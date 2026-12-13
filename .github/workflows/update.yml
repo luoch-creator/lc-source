@@ -29,3 +29,4 @@ jobs:
         run: |
           gh release view source >/dev/null 2>&1 || gh release create source --title "source" --notes "auto-generated source, do not edit"
           gh release upload source apps.json --clobber
+          gh release upload source icons/*.png --clobber

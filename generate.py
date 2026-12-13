@@ -105,9 +105,13 @@ def main():
     with open(os.path.join(HERE, "track.json"), encoding="utf-8") as f:
         track = json.load(f)
     apps = []
+    prefix = track.get("iconURLPrefix", "").rstrip("/")
     for entry in track["apps"]:
         try:
-            apps.append(HANDLERS[entry.get("type", "github")](entry))
+            app = HANDLERS[entry.get("type", "github")](entry)
+            if entry.get("icon") and prefix:
+                app["iconURL"] = f"{prefix}/{entry['icon']}"
+            apps.append(app)
             print(f"  + {entry['name']}")
         except Exception as ex:
             print(f"  ! 跳过 {entry['name']}: {ex}", file=sys.stderr)

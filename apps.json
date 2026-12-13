@@ -17,7 +17,8 @@
     }
    ],
    "versionDate": "2026-12-07T13:44:44Z",
-   "size": 30514267
+   "size": 30514267,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Kazumi.png"
   },
   {
    "name": "HGhub",
@@ -33,7 +34,8 @@
     }
    ],
    "versionDate": "2026-12-13T02:33:10Z",
-   "size": 5920154
+   "size": 5920154,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhub.png"
   },
   {
    "name": "WQ Files",
@@ -49,7 +51,8 @@
     }
    ],
    "versionDate": "2026-12-12T20:11:37Z",
-   "size": 3775340
+   "size": 3775340,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
   },
   {
    "name": "GestaltX",
@@ -65,7 +68,8 @@
     }
    ],
    "versionDate": "2026-11-13T16:46:05Z",
-   "size": 6774794
+   "size": 6774794,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/GestaltX.png"
   },
   {
    "name": "Erosion",
@@ -81,7 +85,8 @@
     }
    ],
    "versionDate": "2026-12-12T13:21:44Z",
-   "size": 7088180
+   "size": 7088180,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Erosion.png"
   },
   {
    "name": "Camlo",
@@ -97,7 +102,8 @@
     }
    ],
    "versionDate": "2026-12-12T13:40:42Z",
-   "size": 9566762
+   "size": 9566762,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Camlo.png"
   },
   {
    "name": "HGhubX",
@@ -113,7 +119,8 @@
     }
    ],
    "versionDate": "2026-12-11T17:11:25Z",
-   "size": 8061957
+   "size": 8061957,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhubX.png"
   },
   {
    "name": "微信实验室",
@@ -129,7 +136,8 @@
     }
    ],
    "versionDate": "2026-12-12T08:55:43Z",
-   "size": 1138249
+   "size": 1138249,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WCLab.png"
   },
   {
    "name": "3106",
@@ -145,7 +153,8 @@
     }
    ],
    "versionDate": "2026-11-27T05:44:00Z",
-   "size": 6282387
+   "size": 6282387,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/3106.png"
   },
   {
    "name": "微信玻璃开关",
@@ -161,7 +170,8 @@
     }
    ],
    "versionDate": "2026-12-12T09:25:42Z",
-   "size": 686477
+   "size": 686477,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WCDuoGlass.png"
   },
   {
    "name": "WCMigrate",
@@ -177,7 +187,8 @@
     }
    ],
    "versionDate": "2026-11-14T09:07:19Z",
-   "size": 1904481
+   "size": 1904481,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WCMigrate.png"
   },
   {
    "name": "HentaiPark",
@@ -193,7 +204,8 @@
     }
    ],
    "versionDate": "2026-12-07T17:03:44Z",
-   "size": 15545295
+   "size": 15545295,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
   },
   {
    "name": "AirBeep",
@@ -209,7 +221,8 @@
     }
    ],
    "versionDate": "2026-12-12T16:10:52Z",
-   "size": 260357
+   "size": 260357,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/AirBeep.png"
   },
   {
    "name": "Applesauce",
@@ -225,7 +238,8 @@
     }
    ],
    "versionDate": "2026-09-13T08:18:46Z",
-   "size": 46123889
+   "size": 46123889,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Applesauce.png"
   },
   {
    "name": "Gester",
@@ -241,7 +255,8 @@
     }
    ],
    "versionDate": "2026-11-08T21:48:08Z",
-   "size": 4322369
+   "size": 4322369,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Gester.png"
   },
   {
    "name": "iPadn",
@@ -257,7 +272,8 @@
     }
    ],
    "versionDate": "2026-11-23T15:22:43Z",
-   "size": 50052300
+   "size": 50052300,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/iPadn.png"
   },
   {
    "name": "AvPlay",
@@ -269,7 +285,8 @@
      "version": "2.3.2",
      "downloadURL": "https://dl.javrocket.top/v2.3.2/AvPlay-2.3.2.ipa"
     }
-   ]
+   ],
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/AvPlay.png"
   },
   {
    "name": "YouTube",
@@ -285,7 +302,8 @@
     }
    ],
    "versionDate": "2026-08-22",
-   "size": 135840058
+   "size": 135840058,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/YouTube.png"
   }
  ]
 }
