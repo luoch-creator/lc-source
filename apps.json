@@ -7,300 +7,338 @@
    "name": "Kazumi",
    "bundleIdentifier": "com.example.kazumi",
    "appID": "com.example.kazumi",
+   "developerName": "Predidit",
+   "localizedDescription": "",
    "version": "2.4.9",
+   "versionDate": "2026-12-07T13:44:44Z",
    "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+   "size": 30514267,
    "versions": [
     {
      "version": "2.4.9",
-     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
      "date": "2026-12-07T13:44:44Z",
+     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
      "size": 30514267
     }
    ],
-   "versionDate": "2026-12-07T13:44:44Z",
-   "size": 30514267,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Kazumi.png"
   },
   {
    "name": "HGhub",
    "bundleIdentifier": "com.hghub.player",
    "appID": "com.hghub.player",
+   "developerName": "Minireel",
+   "localizedDescription": "",
    "version": "0.0.10",
+   "versionDate": "2026-12-13T02:33:10Z",
    "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
+   "size": 5920154,
    "versions": [
     {
      "version": "0.0.10",
-     "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
      "date": "2026-12-13T02:33:10Z",
+     "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
      "size": 5920154
     }
    ],
-   "versionDate": "2026-12-13T02:33:10Z",
-   "size": 5920154,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhub.png"
   },
   {
    "name": "WQ Files",
    "bundleIdentifier": "cz.kolbi.wqfiles",
    "appID": "cz.kolbi.wqfiles",
+   "developerName": "kolbicz",
+   "localizedDescription": "",
    "version": "0.9.63",
+   "versionDate": "2026-12-12T20:11:37Z",
    "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+   "size": 3775340,
    "versions": [
     {
      "version": "0.9.63",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
      "date": "2026-12-12T20:11:37Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
      "size": 3775340
     }
    ],
-   "versionDate": "2026-12-12T20:11:37Z",
-   "size": 3775340,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
   },
   {
    "name": "GestaltX",
    "bundleIdentifier": "com.huami.gestultx",
    "appID": "com.huami.gestultx",
+   "developerName": "huami1314",
+   "localizedDescription": "repo 1.1.1 落后已装 1.1.5，等上游追上",
    "version": "1.1.1",
+   "versionDate": "2026-11-13T16:46:05Z",
    "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+   "size": 6774794,
    "versions": [
     {
      "version": "1.1.1",
-     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
      "date": "2026-11-13T16:46:05Z",
+     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
      "size": 6774794
     }
    ],
-   "versionDate": "2026-11-13T16:46:05Z",
-   "size": 6774794,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/GestaltX.png"
   },
   {
    "name": "Erosion",
    "bundleIdentifier": "com.jbdotparty.Erosion",
    "appID": "com.jbdotparty.Erosion",
+   "developerName": "Kianuni",
+   "localizedDescription": "备选 jailbreakdotparty/Erosion（同 bundle id）",
    "version": "1.0.9",
+   "versionDate": "2026-12-12T13:21:44Z",
    "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+   "size": 7088180,
    "versions": [
     {
      "version": "1.0.9",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
      "date": "2026-12-12T13:21:44Z",
+     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
      "size": 7088180
     }
    ],
-   "versionDate": "2026-12-12T13:21:44Z",
-   "size": 7088180,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Erosion.png"
   },
   {
    "name": "Camlo",
    "bundleIdentifier": "com.kianuni.Camlo",
    "appID": "com.kianuni.Camlo",
+   "developerName": "Kianuni",
+   "localizedDescription": "",
    "version": "1.3.5",
+   "versionDate": "2026-12-12T13:40:42Z",
    "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+   "size": 9566762,
    "versions": [
     {
      "version": "1.3.5",
-     "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
      "date": "2026-12-12T13:40:42Z",
+     "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
      "size": 9566762
     }
    ],
-   "versionDate": "2026-12-12T13:40:42Z",
-   "size": 9566762,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Camlo.png"
   },
   {
    "name": "HGhubX",
    "bundleIdentifier": "com.hghubx.app",
    "appID": "com.hghubx.app",
+   "developerName": "zxsos",
+   "localizedDescription": "",
    "version": "3.8.2",
+   "versionDate": "2026-12-11T17:11:25Z",
    "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+   "size": 8061957,
    "versions": [
     {
      "version": "3.8.2",
-     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
      "date": "2026-12-11T17:11:25Z",
+     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
      "size": 8061957
     }
    ],
-   "versionDate": "2026-12-11T17:11:25Z",
-   "size": 8061957,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhubX.png"
   },
   {
    "name": "微信实验室",
    "bundleIdentifier": "com.huami.wclab",
    "appID": "com.huami.wclab",
+   "developerName": "huami1314",
+   "localizedDescription": "",
    "version": "2.0.3",
+   "versionDate": "2026-12-12T08:55:43Z",
    "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+   "size": 1138249,
    "versions": [
     {
      "version": "2.0.3",
-     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
      "date": "2026-12-12T08:55:43Z",
+     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
      "size": 1138249
     }
    ],
-   "versionDate": "2026-12-12T08:55:43Z",
-   "size": 1138249,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WCLab.png"
   },
   {
    "name": "3106",
    "bundleIdentifier": "com.qingtang.3106",
    "appID": "com.qingtang.3106",
+   "developerName": "QuinnTangO",
+   "localizedDescription": "已装 3.2.12 与上游持平",
    "version": "3.2.12",
+   "versionDate": "2026-11-27T05:44:00Z",
    "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
+   "size": 6282387,
    "versions": [
     {
      "version": "3.2.12",
-     "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
      "date": "2026-11-27T05:44:00Z",
+     "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
      "size": 6282387
     }
    ],
-   "versionDate": "2026-11-27T05:44:00Z",
-   "size": 6282387,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/3106.png"
   },
   {
    "name": "微信玻璃开关",
    "bundleIdentifier": "com.example.wcduoglass",
    "appID": "com.example.wcduoglass",
+   "developerName": "QQ1828848182",
+   "localizedDescription": "上游 2.1.0，已装 2.0.9",
    "version": "2.1.0",
+   "versionDate": "2026-12-12T09:25:42Z",
    "downloadURL": "https://github.com/QQ1828848182/WCDuoGlass-Hotd0g/releases/download/v2.1.0/WCDuoGlass-2.1.0-LC-unsigned.ipa",
+   "size": 686477,
    "versions": [
     {
      "version": "2.1.0",
-     "downloadURL": "https://github.com/QQ1828848182/WCDuoGlass-Hotd0g/releases/download/v2.1.0/WCDuoGlass-2.1.0-LC-unsigned.ipa",
      "date": "2026-12-12T09:25:42Z",
+     "downloadURL": "https://github.com/QQ1828848182/WCDuoGlass-Hotd0g/releases/download/v2.1.0/WCDuoGlass-2.1.0-LC-unsigned.ipa",
      "size": 686477
     }
    ],
-   "versionDate": "2026-12-12T09:25:42Z",
-   "size": 686477,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WCDuoGlass.png"
   },
   {
    "name": "WCMigrate",
    "bundleIdentifier": "local.xchat.transfer",
    "appID": "local.xchat.transfer",
+   "developerName": "yangokok886",
+   "localizedDescription": "新 release 不带 ipa 时自动回退上一个带 ipa 的",
    "version": "1.0.3",
+   "versionDate": "2026-11-14T09:07:19Z",
    "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.3/WCMigrate-1.0.3-build27.ipa",
+   "size": 1904481,
    "versions": [
     {
      "version": "1.0.3",
-     "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.3/WCMigrate-1.0.3-build27.ipa",
      "date": "2026-11-14T09:07:19Z",
+     "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.3/WCMigrate-1.0.3-build27.ipa",
      "size": 1904481
     }
    ],
-   "versionDate": "2026-11-14T09:07:19Z",
-   "size": 1904481,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WCMigrate.png"
   },
   {
    "name": "HentaiPark",
    "bundleIdentifier": "com.hentaipark.hentaiPark",
    "appID": "com.hentaipark.hentaiPark",
+   "developerName": "twobirdsfly",
+   "localizedDescription": "",
    "version": "0.16.1",
+   "versionDate": "2026-12-07T17:03:44Z",
    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
+   "size": 15545295,
    "versions": [
     {
      "version": "0.16.1",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
      "date": "2026-12-07T17:03:44Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
      "size": 15545295
     }
    ],
-   "versionDate": "2026-12-07T17:03:44Z",
-   "size": 15545295,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
   },
   {
    "name": "AirBeep",
    "bundleIdentifier": "com.linkpass888.airbeep",
    "appID": "com.linkpass888.airbeep",
+   "developerName": "LinkPass888",
+   "localizedDescription": "",
    "version": "3.0.5",
+   "versionDate": "2026-12-12T16:10:52Z",
    "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+   "size": 260357,
    "versions": [
     {
      "version": "3.0.5",
-     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
      "date": "2026-12-12T16:10:52Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
      "size": 260357
     }
    ],
-   "versionDate": "2026-12-12T16:10:52Z",
-   "size": 260357,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/AirBeep.png"
   },
   {
    "name": "Applesauce",
    "bundleIdentifier": "io.github.johnny901901901.applesauce",
    "appID": "io.github.johnny901901901.applesauce",
+   "developerName": "johnny901901901",
+   "localizedDescription": "只取 unsigned 变体；repo 0.4.1 落后已装 0.4.2",
    "version": "0.4.1",
+   "versionDate": "2026-09-13T08:18:46Z",
    "downloadURL": "https://github.com/johnny901901901/Applesauce/releases/download/ios-v0.4.1/Applesauce-iOS-unsigned.ipa",
+   "size": 46123889,
    "versions": [
     {
      "version": "0.4.1",
-     "downloadURL": "https://github.com/johnny901901901/Applesauce/releases/download/ios-v0.4.1/Applesauce-iOS-unsigned.ipa",
      "date": "2026-09-13T08:18:46Z",
+     "downloadURL": "https://github.com/johnny901901901/Applesauce/releases/download/ios-v0.4.1/Applesauce-iOS-unsigned.ipa",
      "size": 46123889
     }
    ],
-   "versionDate": "2026-09-13T08:18:46Z",
-   "size": 46123889,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Applesauce.png"
   },
   {
    "name": "Gester",
    "bundleIdentifier": "com.kamui.escape",
    "appID": "com.kamui.escape",
+   "developerName": "sasobhabha",
+   "localizedDescription": "tag 是假 v1，版本号从 ipa 文件名取",
    "version": "2.4.1",
+   "versionDate": "2026-11-08T21:48:08Z",
    "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
+   "size": 4322369,
    "versions": [
     {
      "version": "2.4.1",
-     "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
      "date": "2026-11-08T21:48:08Z",
+     "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
      "size": 4322369
     }
    ],
-   "versionDate": "2026-11-08T21:48:08Z",
-   "size": 4322369,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Gester.png"
   },
   {
    "name": "iPadn",
    "bundleIdentifier": "app.local.iPadn",
    "appID": "app.local.iPadn",
+   "developerName": "mengangs",
+   "localizedDescription": "排除 lite 变体",
    "version": "2.3.5",
+   "versionDate": "2026-11-23T15:22:43Z",
    "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+   "size": 50052300,
    "versions": [
     {
      "version": "2.3.5",
-     "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
      "date": "2026-11-23T15:22:43Z",
+     "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
      "size": 50052300
     }
    ],
-   "versionDate": "2026-11-23T15:22:43Z",
-   "size": 50052300,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/iPadn.png"
   },
   {
    "name": "AvPlay",
    "bundleIdentifier": "com.javdb.avplay2",
    "appID": "com.javdb.avplay2",
+   "developerName": "JavRocket",
+   "localizedDescription": "",
    "version": "2.3.2",
+   "versionDate": "2026-12-13T05:41:59Z",
    "downloadURL": "https://dl.javrocket.top/v2.3.2/AvPlay-2.3.2.ipa",
+   "size": 23318678,
    "versions": [
     {
      "version": "2.3.2",
-     "downloadURL": "https://dl.javrocket.top/v2.3.2/AvPlay-2.3.2.ipa"
+     "date": "2026-12-13T05:41:59Z",
+     "downloadURL": "https://dl.javrocket.top/v2.3.2/AvPlay-2.3.2.ipa",
+     "size": 23318678
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/AvPlay.png"
@@ -309,36 +347,40 @@
    "name": "YouTube",
    "bundleIdentifier": "com.google.ios.youtube",
    "appID": "com.google.ios.youtube",
+   "developerName": "OmniSource",
+   "localizedDescription": "uYouEnhanced 渠道（OmniSource 托管）；备选 fork：asjrx/ASJTube、mrdrvt99/YouProEXTRA、itzzace/ytkace；跨 fork 更新会丢 tweak 设置",
    "version": "21.14.4",
+   "versionDate": "2026-08-22T00:00:00Z",
    "downloadURL": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa",
+   "size": 135840058,
    "versions": [
     {
      "version": "21.14.4",
+     "date": "2026-08-22T00:00:00Z",
      "downloadURL": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa",
-     "date": "2026-08-22",
      "size": 135840058
     }
    ],
-   "versionDate": "2026-08-22",
-   "size": 135840058,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/YouTube.png"
   },
   {
    "name": "LiveContainer Ultimate",
    "bundleIdentifier": "com.kdt.livecontainer",
    "appID": "com.kdt.livecontainer",
+   "developerName": "123huaiyy",
+   "localizedDescription": "lc 宿主本体；ThemeMod 变体已排除",
    "version": "3.8.15.3",
+   "versionDate": "2026-12-12T01:59:00Z",
    "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.3-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
+   "size": 81584558,
    "versions": [
     {
      "version": "3.8.15.3",
-     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.3-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
      "date": "2026-12-12T01:59:00Z",
+     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.3-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
      "size": 81584558
     }
    ],
-   "versionDate": "2026-12-12T01:59:00Z",
-   "size": 81584558,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
   }
  ]

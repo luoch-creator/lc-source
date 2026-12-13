@@ -9,43 +9,79 @@ from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
+STATE_PATH = os.path.join(HERE, "state.json")
 
 
 def http_get(url):
-    # 用系统 curl 而非 urllib：macOS 自装 Python 没有 CA 证书链
-    cmd = ["curl", "-sSL", "--max-time", "120", "-H", "User-Agent: lc-source-generator"]
+    # 用系统 curl 而非 urllib：macOS 自装 Python 没有 CA 证书链；
+    # --http1.1 + 重试：本地网络对 HTTP/2 偶发 framing 错误
+    cmd = ["curl", "-sSL", "--http1.1", "--max-time", "120", "-H", "User-Agent: lc-source-generator"]
     if TOKEN and "api.github.com" in url:
         cmd += ["-H", f"Authorization: Bearer {TOKEN}"]
     cmd.append(url)
-    r = subprocess.run(cmd, capture_output=True)
-    if r.returncode != 0:
-        raise RuntimeError(f"curl 失败: {r.stderr.decode(errors='replace')[:200]}")
-    return r.stdout
+    last_err = ""
+    for attempt in range(3):
+        r = subprocess.run(cmd, capture_output=True)
+        if r.returncode == 0:
+            return r.stdout
+        last_err = r.stderr.decode(errors="replace")[:200]
+    raise RuntimeError(f"curl 失败(重试3次): {last_err}")
 
 
 def now_iso():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def build_app(name, bundle_id, version, date, url, size=None, icon=None):
-    # date=None 时不写 versionDate：避免「生成时刻」这类非确定值造成每次运行都变更
-    v = {"version": version, "downloadURL": url}
-    if date:
-        v["date"] = date
-    if size:
-        v["size"] = size
+def normalize_date(date):
+    # AltStore/SideStore 的日期解析要完整 ISO8601，纯日期补 T00:00:00Z
+    if date and "T" not in date:
+        return date + "T00:00:00Z"
+    return date
+
+
+def load_state():
+    if os.path.exists(STATE_PATH):
+        with open(STATE_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def save_state(state):
+    with open(STATE_PATH, "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=1, sort_keys=True)
+
+
+def stateful_date(bundle_id, version):
+    # 「版本 → 首次发现时间」缓存：保证同一版本输出稳定，避免每次运行都变
+    state = load_state()
+    key = f"{bundle_id}:{version}"
+    if key not in state:
+        state[key] = now_iso()
+        save_state(state)
+    return state[key]
+
+
+def content_length(url):
+    head = subprocess.run(["curl", "-sIL", "--max-time", "60", url], capture_output=True, text=True).stdout
+    m = re.search(r"(?i)content-length:\s*(\d+)", head)
+    return int(m.group(1)) if m else 0
+
+
+def build_app(name, bundle_id, version, date, url, size=None, icon=None, developer=None, description=None):
+    date = normalize_date(date) or now_iso()
+    v = {"version": version, "date": date, "downloadURL": url, "size": size or 0}
     app = {
         "name": name,
         "bundleIdentifier": bundle_id,
         "appID": bundle_id,
+        "developerName": developer or "unknown",
+        "localizedDescription": description or "",
         "version": version,
+        "versionDate": date,
         "downloadURL": url,
+        "size": size or 0,
         "versions": [v],
     }
-    if date:
-        app["versionDate"] = date
-    if size:
-        app["size"] = size
     if icon:
         app["iconURL"] = icon
     return app
@@ -75,8 +111,10 @@ def from_github(entry):
             version = m.group(1)
         else:
             version = rel.get("tag_name", "").lstrip("v")
+        developer = entry.get("developer") or entry["repo"].split("/")[0]
         return build_app(entry["name"], entry["bundleIdentifier"], version,
-                         rel.get("published_at") or now_iso(), a["browser_download_url"], a.get("size"))
+                         rel.get("published_at"), a["browser_download_url"], a.get("size"),
+                         developer=developer, description=entry.get("note"))
     raise ValueError(f"近 30 个 release 都没有匹配 {pat.pattern} 的 ipa")
 
 
@@ -89,14 +127,19 @@ def from_html_url(entry):
     vm = re.search(entry["versionFromUrlRegex"], url)
     if not vm:
         raise ValueError(f"直链 {url} 提取不到版本号")
-    return build_app(entry["name"], entry["bundleIdentifier"], vm.group(1), None, url)
+    version = vm.group(1)
+    return build_app(entry["name"], entry["bundleIdentifier"], version,
+                     stateful_date(entry["bundleIdentifier"], version), url,
+                     content_length(url),
+                     developer=entry.get("developer") or "unknown", description=entry.get("note"))
 
 
 def from_upstream_json(entry):
     d = json.loads(http_get(entry["url"]))
     v = d["versions"][0]
-    return build_app(entry["name"], entry["bundleIdentifier"], v["version"],
-                     v.get("date") or now_iso(), v["downloadURL"], v.get("size"))
+    return build_app(entry["name"], entry["bundleIdentifier"], v["version"], v.get("date"),
+                     v["downloadURL"], v.get("size"),
+                     developer=entry.get("developer") or "unknown", description=entry.get("note"))
 
 
 HANDLERS = {"github": from_github, "html-url": from_html_url, "upstream-json": from_upstream_json}
@@ -125,7 +168,8 @@ def main():
         for m in manual.get("apps", []):
             apps.append(build_app(m["name"], m["bundleIdentifier"], m["version"],
                                   m.get("versionDate") or now_iso(), m["downloadURL"],
-                                  m.get("size"), m.get("iconURL")))
+                                  m.get("size"), m.get("iconURL"),
+                                  m.get("developerName"), m.get("localizedDescription")))
     source = {
         "name": track.get("sourceName", "lc-source"),
         "subtitle": track.get("sourceSubtitle", ""),

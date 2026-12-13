@@ -22,6 +22,7 @@ jobs:
           git config user.name "lc-source-bot"
           git config user.email "actions@github.com"
           git add apps.json
+          git add state.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "update apps.json" && git push)
       - name: publish release asset
         env:
