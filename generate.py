@@ -67,13 +67,13 @@ def content_length(url):
     return int(m.group(1)) if m else 0
 
 
-def build_app(name, bundle_id, version, date, url, size=None, icon=None, developer=None, description=None):
+def build_app(name, bundle_id, version, date, url, size=None, icon=None, developer=None, description=None, app_id=None):
     date = normalize_date(date) or now_iso()
     v = {"version": version, "date": date, "downloadURL": url, "size": size or 0}
     app = {
         "name": name,
         "bundleIdentifier": bundle_id,
-        "appID": bundle_id,
+        "appID": app_id or bundle_id,
         "developerName": developer or "unknown",
         "localizedDescription": description or "",
         "version": version,
@@ -114,7 +114,8 @@ def from_github(entry):
         developer = entry.get("developer") or entry["repo"].split("/")[0]
         return build_app(entry["name"], entry["bundleIdentifier"], version,
                          rel.get("published_at"), a["browser_download_url"], a.get("size"),
-                         developer=developer, description=entry.get("note"))
+                         developer=developer, description=entry.get("note"),
+                         app_id=entry.get("appID"))
     raise ValueError(f"近 30 个 release 都没有匹配 {pat.pattern} 的 ipa")
 
 

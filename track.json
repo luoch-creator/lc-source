@@ -22,6 +22,6 @@
     {"name": "iPadn", "bundleIdentifier": "app.local.iPadn", "repo": "mengangs/ipadn", "assetRegex": "^iPadn-[0-9.]+-unsigned\\.ipa$", "icon": "iPadn.png", "note": "排除 lite 变体"},
     {"name": "AvPlay", "bundleIdentifier": "com.javdb.avplay2", "type": "html-url", "url": "https://www.javrocket.top/", "urlRegex": "https://dl\\.javrocket\\.top/[^\"' ]+\\.ipa", "versionFromUrlRegex": "/v([0-9.]+)/", "icon": "AvPlay.png", "developer": "JavRocket"},
     {"name": "YouTube", "bundleIdentifier": "com.google.ios.youtube", "type": "upstream-json", "url": "https://raw.githubusercontent.com/iyanmahbub/OmniSource/main/api/v2/apps/uyouenhanced/versions.json", "icon": "YouTube.png", "developer": "OmniSource", "note": "uYouEnhanced 渠道（OmniSource 托管）；备选 fork：asjrx/ASJTube、mrdrvt99/YouProEXTRA、itzzace/ytkace；跨 fork 更新会丢 tweak 设置"},
-    {"name": "LiveContainer Ultimate", "bundleIdentifier": "com.kdt.livecontainer", "repo": "123huaiyy/LiveContainer-Ultimate", "assetRegex": "-Ultimate\\.ipa$", "tagRegex": "v(.+)-ultimate", "icon": "LiveContainerUltimate.png", "note": "lc 宿主本体；ThemeMod 变体已排除"}
+    {"name": "LiveContainer Ultimate", "bundleIdentifier": "com.kdt.livecontainer", "appID": "com.kdt.livecontainer.ultimate", "repo": "123huaiyy/LiveContainer-Ultimate", "assetRegex": "-Ultimate\\.ipa$", "tagRegex": "v(.+)-ultimate", "icon": "LiveContainerUltimate.png", "note": "lc 宿主本体；ThemeMod 变体已排除；appID 用唯一值避免与官方源同 id 条目被去重"}
   ]
 }
