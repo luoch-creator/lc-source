@@ -366,9 +366,9 @@
   {
    "name": "LiveContainer Ultimate",
    "bundleIdentifier": "com.kdt.livecontainer",
-   "appID": "com.kdt.livecontainer.ultimate",
+   "appID": "com.kdt.livecontainer",
    "developerName": "123huaiyy",
-   "localizedDescription": "lc 宿主本体；ThemeMod 变体已排除；appID 用唯一值避免与官方源同 id 条目被去重",
+   "localizedDescription": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装",
    "version": "3.8.15.3",
    "versionDate": "2026-12-12T01:59:00Z",
    "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.3-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
