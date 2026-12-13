@@ -9,16 +9,16 @@
    "appID": "com.example.kazumi",
    "developerName": "Predidit",
    "localizedDescription": "",
-   "version": "2.4.9",
-   "versionDate": "2026-12-07T13:44:44Z",
-   "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
-   "size": 30514267,
+   "version": "2.5.0",
+   "versionDate": "2026-12-13T11:51:25Z",
+   "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+   "size": 30666036,
    "versions": [
     {
-     "version": "2.4.9",
-     "date": "2026-12-07T13:44:44Z",
-     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
-     "size": 30514267
+     "version": "2.5.0",
+     "date": "2026-12-13T11:51:25Z",
+     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+     "size": 30666036
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Kazumi.png"
@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.63",
-   "versionDate": "2026-12-12T20:11:37Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-   "size": 3775340,
+   "version": "0.9.71",
+   "versionDate": "2026-12-13T16:35:50Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+   "size": 3893984,
    "versions": [
     {
-     "version": "0.9.63",
-     "date": "2026-12-12T20:11:37Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-     "size": 3775340
+     "version": "0.9.71",
+     "date": "2026-12-13T16:35:50Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+     "size": 3893984
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
@@ -369,16 +369,16 @@
    "appID": "com.kdt.livecontainer",
    "developerName": "123huaiyy",
    "localizedDescription": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装",
-   "version": "3.8.15.3",
-   "versionDate": "2026-12-12T01:59:00Z",
-   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.3-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-   "size": 81584558,
+   "version": "3.8.15.4",
+   "versionDate": "2026-12-13T14:13:26Z",
+   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.4-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
+   "size": 81946594,
    "versions": [
     {
-     "version": "3.8.15.3",
-     "date": "2026-12-12T01:59:00Z",
-     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.3-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-     "size": 81584558
+     "version": "3.8.15.4",
+     "date": "2026-12-13T14:13:26Z",
+     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.4-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
+     "size": 81946594
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
