@@ -148,6 +148,22 @@
    "size": 6282387
   },
   {
+   "name": "微信玻璃开关",
+   "bundleIdentifier": "com.example.wcduoglass",
+   "version": "2.1.0",
+   "downloadURL": "https://github.com/QQ1828848182/WCDuoGlass-Hotd0g/releases/download/v2.1.0/WCDuoGlass-2.1.0-LC-unsigned.ipa",
+   "versions": [
+    {
+     "version": "2.1.0",
+     "downloadURL": "https://github.com/QQ1828848182/WCDuoGlass-Hotd0g/releases/download/v2.1.0/WCDuoGlass-2.1.0-LC-unsigned.ipa",
+     "date": "2026-12-12T09:25:42Z",
+     "size": 686477
+    }
+   ],
+   "versionDate": "2026-12-12T09:25:42Z",
+   "size": 686477
+  },
+  {
    "name": "WCMigrate",
    "bundleIdentifier": "local.xchat.transfer",
    "version": "1.0.3",

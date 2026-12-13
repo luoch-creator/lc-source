@@ -12,6 +12,7 @@
     {"name": "HGhubX", "bundleIdentifier": "com.hghubx.app", "repo": "zxsos/HGhubX", "assetRegex": "\\.ipa$"},
     {"name": "微信实验室", "bundleIdentifier": "com.huami.wclab", "repo": "huami1314/WCLab", "assetRegex": "\\.ipa$"},
     {"name": "3106", "bundleIdentifier": "com.qingtang.3106", "repo": "QuinnTangO/3106", "assetRegex": "\\.ipa$", "note": "已装 3.2.12 与上游持平"},
+    {"name": "微信玻璃开关", "bundleIdentifier": "com.example.wcduoglass", "repo": "QQ1828848182/WCDuoGlass-Hotd0g", "assetRegex": "\\.ipa$", "note": "上游 2.1.0，已装 2.0.9"},
     {"name": "WCMigrate", "bundleIdentifier": "local.xchat.transfer", "repo": "yangokok886/WCMigrate", "assetRegex": "\\.ipa$", "note": "新 release 不带 ipa 时自动回退上一个带 ipa 的"},
     {"name": "HentaiPark", "bundleIdentifier": "com.hentaipark.hentaiPark", "repo": "twobirdsfly/Hentai-Park", "assetRegex": "ios-arm64-unsigned\\.ipa$"},
     {"name": "AirBeep", "bundleIdentifier": "com.linkpass888.airbeep", "repo": "LinkPass888/AirBeep", "assetRegex": "\\.ipa$"},
