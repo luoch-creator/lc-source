@@ -1,0 +1,31 @@
+name: update source
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [track.json, manual.json, generate.py]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: generate apps.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 generate.py
+      - name: commit if changed
+        run: |
+          git config user.name "lc-source-bot"
+          git config user.email "actions@github.com"
+          git add apps.json
+          git diff --cached --quiet || (git commit -m "update apps.json" && git push)
+      - name: publish release asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view source >/dev/null 2>&1 || gh release create source --title "source" --notes "auto-generated source, do not edit"
+          gh release upload source apps.json --clobber

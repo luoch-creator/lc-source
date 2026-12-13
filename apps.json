@@ -1,0 +1,261 @@
+{
+ "name": "lc-source",
+ "subtitle": "个人应用更新源",
+ "tintColor": "025EB9",
+ "apps": [
+  {
+   "name": "Kazumi",
+   "bundleIdentifier": "com.example.kazumi",
+   "version": "2.4.9",
+   "versionDate": "2026-12-07T13:44:44Z",
+   "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+   "versions": [
+    {
+     "version": "2.4.9",
+     "date": "2026-12-07T13:44:44Z",
+     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+     "size": 30514267
+    }
+   ],
+   "size": 30514267
+  },
+  {
+   "name": "HGhub",
+   "bundleIdentifier": "com.hghub.player",
+   "version": "0.0.10",
+   "versionDate": "2026-12-13T02:33:10Z",
+   "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
+   "versions": [
+    {
+     "version": "0.0.10",
+     "date": "2026-12-13T02:33:10Z",
+     "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
+     "size": 5920154
+    }
+   ],
+   "size": 5920154
+  },
+  {
+   "name": "WQ Files",
+   "bundleIdentifier": "cz.kolbi.wqfiles",
+   "version": "0.9.63",
+   "versionDate": "2026-12-12T20:11:37Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+   "versions": [
+    {
+     "version": "0.9.63",
+     "date": "2026-12-12T20:11:37Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+     "size": 3775340
+    }
+   ],
+   "size": 3775340
+  },
+  {
+   "name": "GestaltX",
+   "bundleIdentifier": "com.huami.gestultx",
+   "version": "1.1.1",
+   "versionDate": "2026-11-13T16:46:05Z",
+   "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+   "versions": [
+    {
+     "version": "1.1.1",
+     "date": "2026-11-13T16:46:05Z",
+     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+     "size": 6774794
+    }
+   ],
+   "size": 6774794
+  },
+  {
+   "name": "Erosion",
+   "bundleIdentifier": "com.jbdotparty.Erosion",
+   "version": "1.0.9",
+   "versionDate": "2026-12-12T13:21:44Z",
+   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+   "versions": [
+    {
+     "version": "1.0.9",
+     "date": "2026-12-12T13:21:44Z",
+     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+     "size": 7088180
+    }
+   ],
+   "size": 7088180
+  },
+  {
+   "name": "Camlo",
+   "bundleIdentifier": "com.kianuni.Camlo",
+   "version": "1.3.5",
+   "versionDate": "2026-12-12T13:40:42Z",
+   "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+   "versions": [
+    {
+     "version": "1.3.5",
+     "date": "2026-12-12T13:40:42Z",
+     "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+     "size": 9566762
+    }
+   ],
+   "size": 9566762
+  },
+  {
+   "name": "HGhubX",
+   "bundleIdentifier": "com.hghubx.app",
+   "version": "3.8.2",
+   "versionDate": "2026-12-11T17:11:25Z",
+   "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+   "versions": [
+    {
+     "version": "3.8.2",
+     "date": "2026-12-11T17:11:25Z",
+     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+     "size": 8061957
+    }
+   ],
+   "size": 8061957
+  },
+  {
+   "name": "微信实验室",
+   "bundleIdentifier": "com.huami.wclab",
+   "version": "2.0.3",
+   "versionDate": "2026-12-12T08:55:43Z",
+   "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+   "versions": [
+    {
+     "version": "2.0.3",
+     "date": "2026-12-12T08:55:43Z",
+     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+     "size": 1138249
+    }
+   ],
+   "size": 1138249
+  },
+  {
+   "name": "WCMigrate",
+   "bundleIdentifier": "local.xchat.transfer",
+   "version": "1.0.3",
+   "versionDate": "2026-11-14T09:07:19Z",
+   "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.3/WCMigrate-1.0.3-build27.ipa",
+   "versions": [
+    {
+     "version": "1.0.3",
+     "date": "2026-11-14T09:07:19Z",
+     "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.3/WCMigrate-1.0.3-build27.ipa",
+     "size": 1904481
+    }
+   ],
+   "size": 1904481
+  },
+  {
+   "name": "HentaiPark",
+   "bundleIdentifier": "com.hentaipark.hentaiPark",
+   "version": "0.16.1",
+   "versionDate": "2026-12-07T17:03:44Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
+   "versions": [
+    {
+     "version": "0.16.1",
+     "date": "2026-12-07T17:03:44Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
+     "size": 15545295
+    }
+   ],
+   "size": 15545295
+  },
+  {
+   "name": "AirBeep",
+   "bundleIdentifier": "com.linkpass888.airbeep",
+   "version": "3.0.5",
+   "versionDate": "2026-12-12T16:10:52Z",
+   "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+   "versions": [
+    {
+     "version": "3.0.5",
+     "date": "2026-12-12T16:10:52Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+     "size": 260357
+    }
+   ],
+   "size": 260357
+  },
+  {
+   "name": "Applesauce",
+   "bundleIdentifier": "io.github.johnny901901901.applesauce",
+   "version": "0.4.1",
+   "versionDate": "2026-09-13T08:18:46Z",
+   "downloadURL": "https://github.com/johnny901901901/Applesauce/releases/download/ios-v0.4.1/Applesauce-iOS-unsigned.ipa",
+   "versions": [
+    {
+     "version": "0.4.1",
+     "date": "2026-09-13T08:18:46Z",
+     "downloadURL": "https://github.com/johnny901901901/Applesauce/releases/download/ios-v0.4.1/Applesauce-iOS-unsigned.ipa",
+     "size": 46123889
+    }
+   ],
+   "size": 46123889
+  },
+  {
+   "name": "Gester",
+   "bundleIdentifier": "com.kamui.escape",
+   "version": "2.4.1",
+   "versionDate": "2026-11-08T21:48:08Z",
+   "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
+   "versions": [
+    {
+     "version": "2.4.1",
+     "date": "2026-11-08T21:48:08Z",
+     "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
+     "size": 4322369
+    }
+   ],
+   "size": 4322369
+  },
+  {
+   "name": "iPadn",
+   "bundleIdentifier": "app.local.iPadn",
+   "version": "2.3.5",
+   "versionDate": "2026-11-23T15:22:43Z",
+   "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+   "versions": [
+    {
+     "version": "2.3.5",
+     "date": "2026-11-23T15:22:43Z",
+     "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+     "size": 50052300
+    }
+   ],
+   "size": 50052300
+  },
+  {
+   "name": "AvPlay",
+   "bundleIdentifier": "com.javdb.avplay2",
+   "version": "2.3.2",
+   "versionDate": "2026-12-13T04:20:18Z",
+   "downloadURL": "https://dl.javrocket.top/v2.3.2/AvPlay-2.3.2.ipa",
+   "versions": [
+    {
+     "version": "2.3.2",
+     "date": "2026-12-13T04:20:18Z",
+     "downloadURL": "https://dl.javrocket.top/v2.3.2/AvPlay-2.3.2.ipa"
+    }
+   ]
+  },
+  {
+   "name": "YouTube",
+   "bundleIdentifier": "com.google.ios.youtube",
+   "version": "21.14.4",
+   "versionDate": "2026-08-22",
+   "downloadURL": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa",
+   "versions": [
+    {
+     "version": "21.14.4",
+     "date": "2026-08-22",
+     "downloadURL": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa",
+     "size": 135840058
+    }
+   ],
+   "size": 135840058
+  }
+ ]
+}
