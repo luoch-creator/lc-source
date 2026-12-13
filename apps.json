@@ -6,6 +6,7 @@
   {
    "name": "Kazumi",
    "bundleIdentifier": "com.example.kazumi",
+   "appID": "com.example.kazumi",
    "version": "2.4.9",
    "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
    "versions": [
@@ -23,6 +24,7 @@
   {
    "name": "HGhub",
    "bundleIdentifier": "com.hghub.player",
+   "appID": "com.hghub.player",
    "version": "0.0.10",
    "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
    "versions": [
@@ -40,6 +42,7 @@
   {
    "name": "WQ Files",
    "bundleIdentifier": "cz.kolbi.wqfiles",
+   "appID": "cz.kolbi.wqfiles",
    "version": "0.9.63",
    "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
    "versions": [
@@ -57,6 +60,7 @@
   {
    "name": "GestaltX",
    "bundleIdentifier": "com.huami.gestultx",
+   "appID": "com.huami.gestultx",
    "version": "1.1.1",
    "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
    "versions": [
@@ -74,6 +78,7 @@
   {
    "name": "Erosion",
    "bundleIdentifier": "com.jbdotparty.Erosion",
+   "appID": "com.jbdotparty.Erosion",
    "version": "1.0.9",
    "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
    "versions": [
@@ -91,6 +96,7 @@
   {
    "name": "Camlo",
    "bundleIdentifier": "com.kianuni.Camlo",
+   "appID": "com.kianuni.Camlo",
    "version": "1.3.5",
    "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
    "versions": [
@@ -108,6 +114,7 @@
   {
    "name": "HGhubX",
    "bundleIdentifier": "com.hghubx.app",
+   "appID": "com.hghubx.app",
    "version": "3.8.2",
    "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
    "versions": [
@@ -125,6 +132,7 @@
   {
    "name": "微信实验室",
    "bundleIdentifier": "com.huami.wclab",
+   "appID": "com.huami.wclab",
    "version": "2.0.3",
    "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
    "versions": [
@@ -142,6 +150,7 @@
   {
    "name": "3106",
    "bundleIdentifier": "com.qingtang.3106",
+   "appID": "com.qingtang.3106",
    "version": "3.2.12",
    "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
    "versions": [
@@ -159,6 +168,7 @@
   {
    "name": "微信玻璃开关",
    "bundleIdentifier": "com.example.wcduoglass",
+   "appID": "com.example.wcduoglass",
    "version": "2.1.0",
    "downloadURL": "https://github.com/QQ1828848182/WCDuoGlass-Hotd0g/releases/download/v2.1.0/WCDuoGlass-2.1.0-LC-unsigned.ipa",
    "versions": [
@@ -176,6 +186,7 @@
   {
    "name": "WCMigrate",
    "bundleIdentifier": "local.xchat.transfer",
+   "appID": "local.xchat.transfer",
    "version": "1.0.3",
    "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.3/WCMigrate-1.0.3-build27.ipa",
    "versions": [
@@ -193,6 +204,7 @@
   {
    "name": "HentaiPark",
    "bundleIdentifier": "com.hentaipark.hentaiPark",
+   "appID": "com.hentaipark.hentaiPark",
    "version": "0.16.1",
    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
    "versions": [
@@ -210,6 +222,7 @@
   {
    "name": "AirBeep",
    "bundleIdentifier": "com.linkpass888.airbeep",
+   "appID": "com.linkpass888.airbeep",
    "version": "3.0.5",
    "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
    "versions": [
@@ -227,6 +240,7 @@
   {
    "name": "Applesauce",
    "bundleIdentifier": "io.github.johnny901901901.applesauce",
+   "appID": "io.github.johnny901901901.applesauce",
    "version": "0.4.1",
    "downloadURL": "https://github.com/johnny901901901/Applesauce/releases/download/ios-v0.4.1/Applesauce-iOS-unsigned.ipa",
    "versions": [
@@ -244,6 +258,7 @@
   {
    "name": "Gester",
    "bundleIdentifier": "com.kamui.escape",
+   "appID": "com.kamui.escape",
    "version": "2.4.1",
    "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
    "versions": [
@@ -261,6 +276,7 @@
   {
    "name": "iPadn",
    "bundleIdentifier": "app.local.iPadn",
+   "appID": "app.local.iPadn",
    "version": "2.3.5",
    "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
    "versions": [
@@ -278,6 +294,7 @@
   {
    "name": "AvPlay",
    "bundleIdentifier": "com.javdb.avplay2",
+   "appID": "com.javdb.avplay2",
    "version": "2.3.2",
    "downloadURL": "https://dl.javrocket.top/v2.3.2/AvPlay-2.3.2.ipa",
    "versions": [
@@ -291,6 +308,7 @@
   {
    "name": "YouTube",
    "bundleIdentifier": "com.google.ios.youtube",
+   "appID": "com.google.ios.youtube",
    "version": "21.14.4",
    "downloadURL": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa",
    "versions": [
@@ -308,6 +326,7 @@
   {
    "name": "LiveContainer Ultimate",
    "bundleIdentifier": "com.kdt.livecontainer",
+   "appID": "com.kdt.livecontainer",
    "version": "3.8.15.3",
    "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.3-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
    "versions": [

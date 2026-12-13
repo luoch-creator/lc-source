@@ -37,6 +37,7 @@ def build_app(name, bundle_id, version, date, url, size=None, icon=None):
     app = {
         "name": name,
         "bundleIdentifier": bundle_id,
+        "appID": bundle_id,
         "version": version,
         "downloadURL": url,
         "versions": [v],
