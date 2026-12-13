@@ -304,6 +304,23 @@
    "versionDate": "2026-08-22",
    "size": 135840058,
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/YouTube.png"
+  },
+  {
+   "name": "LiveContainer Ultimate",
+   "bundleIdentifier": "com.kdt.livecontainer",
+   "version": "3.8.15.3",
+   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.3-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
+   "versions": [
+    {
+     "version": "3.8.15.3",
+     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.3-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
+     "date": "2026-12-12T01:59:00Z",
+     "size": 81584558
+    }
+   ],
+   "versionDate": "2026-12-12T01:59:00Z",
+   "size": 81584558,
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
   }
  ]
 }
