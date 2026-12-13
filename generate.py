@@ -28,17 +28,21 @@ def now_iso():
 
 
 def build_app(name, bundle_id, version, date, url, size=None, icon=None):
-    v = {"version": version, "date": date, "downloadURL": url}
+    # date=None 时不写 versionDate：避免「生成时刻」这类非确定值造成每次运行都变更
+    v = {"version": version, "downloadURL": url}
+    if date:
+        v["date"] = date
     if size:
         v["size"] = size
     app = {
         "name": name,
         "bundleIdentifier": bundle_id,
         "version": version,
-        "versionDate": date,
         "downloadURL": url,
         "versions": [v],
     }
+    if date:
+        app["versionDate"] = date
     if size:
         app["size"] = size
     if icon:
@@ -84,7 +88,7 @@ def from_html_url(entry):
     vm = re.search(entry["versionFromUrlRegex"], url)
     if not vm:
         raise ValueError(f"直链 {url} 提取不到版本号")
-    return build_app(entry["name"], entry["bundleIdentifier"], vm.group(1), now_iso(), url)
+    return build_app(entry["name"], entry["bundleIdentifier"], vm.group(1), None, url)
 
 
 def from_upstream_json(entry):
