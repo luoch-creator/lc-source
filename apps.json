@@ -29,16 +29,16 @@
    "appID": "com.hghub.player",
    "developerName": "Minireel",
    "localizedDescription": "",
-   "version": "0.0.10",
-   "versionDate": "2026-12-13T02:33:10Z",
-   "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
-   "size": 5920154,
+   "version": "0.0.11",
+   "versionDate": "2026-12-14T10:22:32Z",
+   "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+   "size": 5922618,
    "versions": [
     {
-     "version": "0.0.10",
-     "date": "2026-12-13T02:33:10Z",
-     "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
-     "size": 5920154
+     "version": "0.0.11",
+     "date": "2026-12-14T10:22:32Z",
+     "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+     "size": 5922618
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhub.png"
@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.71",
-   "versionDate": "2026-12-13T16:35:50Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-   "size": 3893984,
+   "version": "0.9.72",
+   "versionDate": "2026-12-14T12:59:46Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+   "size": 3983302,
    "versions": [
     {
-     "version": "0.9.71",
-     "date": "2026-12-13T16:35:50Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-     "size": 3893984
+     "version": "0.9.72",
+     "date": "2026-12-14T12:59:46Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+     "size": 3983302
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
@@ -229,16 +229,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.16.1",
-   "versionDate": "2026-12-07T17:03:44Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
-   "size": 15545295,
+   "version": "0.17.0",
+   "versionDate": "2026-12-14T12:26:58Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.0/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
+   "size": 19292845,
    "versions": [
     {
-     "version": "0.16.1",
-     "date": "2026-12-07T17:03:44Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
-     "size": 15545295
+     "version": "0.17.0",
+     "date": "2026-12-14T12:26:58Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.0/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
+     "size": 19292845
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
@@ -249,16 +249,16 @@
    "appID": "com.linkpass888.airbeep",
    "developerName": "LinkPass888",
    "localizedDescription": "",
-   "version": "3.0.5",
-   "versionDate": "2026-12-12T16:10:52Z",
-   "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
-   "size": 260357,
+   "version": "3.0.7",
+   "versionDate": "2026-12-14T07:24:35Z",
+   "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+   "size": 256987,
    "versions": [
     {
-     "version": "3.0.5",
-     "date": "2026-12-12T16:10:52Z",
-     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
-     "size": 260357
+     "version": "3.0.7",
+     "date": "2026-12-14T07:24:35Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+     "size": 256987
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/AirBeep.png"
@@ -369,16 +369,16 @@
    "appID": "com.kdt.livecontainer",
    "developerName": "123huaiyy",
    "localizedDescription": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装",
-   "version": "3.8.15.4",
-   "versionDate": "2026-12-13T14:13:26Z",
-   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.4-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-   "size": 81946594,
+   "version": "3.8.15.5",
+   "versionDate": "2026-12-14T14:20:51Z",
+   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.5-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
+   "size": 81980782,
    "versions": [
     {
-     "version": "3.8.15.4",
-     "date": "2026-12-13T14:13:26Z",
-     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.4-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-     "size": 81946594
+     "version": "3.8.15.5",
+     "date": "2026-12-14T14:20:51Z",
+     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.5-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
+     "size": 81980782
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
