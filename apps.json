@@ -89,16 +89,16 @@
    "appID": "com.jbdotparty.Erosion",
    "developerName": "Kianuni",
    "localizedDescription": "备选 jailbreakdotparty/Erosion（同 bundle id）",
-   "version": "1.0.9",
-   "versionDate": "2026-12-12T13:21:44Z",
-   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-   "size": 7088180,
+   "version": "1.0.10",
+   "versionDate": "2026-12-15T08:44:23Z",
+   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+   "size": 7106333,
    "versions": [
     {
-     "version": "1.0.9",
-     "date": "2026-12-12T13:21:44Z",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-     "size": 7088180
+     "version": "1.0.10",
+     "date": "2026-12-15T08:44:23Z",
+     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+     "size": 7106333
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Erosion.png"
@@ -229,16 +229,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.17.0",
-   "versionDate": "2026-12-14T12:26:58Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.0/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
-   "size": 19292845,
+   "version": "0.17.1",
+   "versionDate": "2026-12-15T05:45:09Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.1/HentaiPark-0.17.1-92-ios-arm64-unsigned.ipa",
+   "size": 19565475,
    "versions": [
     {
-     "version": "0.17.0",
-     "date": "2026-12-14T12:26:58Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.0/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
-     "size": 19292845
+     "version": "0.17.1",
+     "date": "2026-12-15T05:45:09Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.1/HentaiPark-0.17.1-92-ios-arm64-unsigned.ipa",
+     "size": 19565475
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
@@ -249,16 +249,16 @@
    "appID": "com.linkpass888.airbeep",
    "developerName": "LinkPass888",
    "localizedDescription": "",
-   "version": "3.0.7",
-   "versionDate": "2026-12-14T07:24:35Z",
-   "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
-   "size": 256987,
+   "version": "3.0.8",
+   "versionDate": "2026-12-15T01:37:36Z",
+   "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+   "size": 255858,
    "versions": [
     {
-     "version": "3.0.7",
-     "date": "2026-12-14T07:24:35Z",
-     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
-     "size": 256987
+     "version": "3.0.8",
+     "date": "2026-12-15T01:37:36Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+     "size": 255858
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/AirBeep.png"
