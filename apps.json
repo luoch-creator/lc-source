@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.72",
-   "versionDate": "2026-12-14T12:59:46Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
-   "size": 3983302,
+   "version": "0.9.73",
+   "versionDate": "2026-12-16T11:50:24Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+   "size": 4009125,
    "versions": [
     {
-     "version": "0.9.72",
-     "date": "2026-12-14T12:59:46Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
-     "size": 3983302
+     "version": "0.9.73",
+     "date": "2026-12-16T11:50:24Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+     "size": 4009125
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
@@ -149,16 +149,16 @@
    "appID": "com.huami.wclab",
    "developerName": "huami1314",
    "localizedDescription": "",
-   "version": "2.0.4",
-   "versionDate": "2026-12-16T08:33:55Z",
-   "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
-   "size": 1152477,
+   "version": "2.0.5",
+   "versionDate": "2026-12-16T08:43:18Z",
+   "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+   "size": 1152643,
    "versions": [
     {
-     "version": "2.0.4",
-     "date": "2026-12-16T08:33:55Z",
-     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
-     "size": 1152477
+     "version": "2.0.5",
+     "date": "2026-12-16T08:43:18Z",
+     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+     "size": 1152643
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WCLab.png"
@@ -229,16 +229,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.17.1",
-   "versionDate": "2026-12-15T05:45:09Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.1/HentaiPark-0.17.1-92-ios-arm64-unsigned.ipa",
-   "size": 19565475,
+   "version": "0.17.2",
+   "versionDate": "2026-12-16T10:14:06Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.2/HentaiPark-0.17.2-93-ios-arm64-unsigned.ipa",
+   "size": 19575055,
    "versions": [
     {
-     "version": "0.17.1",
-     "date": "2026-12-15T05:45:09Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.1/HentaiPark-0.17.1-92-ios-arm64-unsigned.ipa",
-     "size": 19565475
+     "version": "0.17.2",
+     "date": "2026-12-16T10:14:06Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.2/HentaiPark-0.17.2-93-ios-arm64-unsigned.ipa",
+     "size": 19575055
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
