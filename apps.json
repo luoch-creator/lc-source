@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.73",
-   "versionDate": "2026-12-16T11:50:24Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
-   "size": 4009125,
+   "version": "0.9.74",
+   "versionDate": "2026-12-17T12:20:40Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+   "size": 4032978,
    "versions": [
     {
-     "version": "0.9.73",
-     "date": "2026-12-16T11:50:24Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
-     "size": 4009125
+     "version": "0.9.74",
+     "date": "2026-12-17T12:20:40Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+     "size": 4032978
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
