@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.74",
-   "versionDate": "2026-12-17T12:20:40Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-   "size": 4032978,
+   "version": "0.9.75",
+   "versionDate": "2026-12-18T17:00:09Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+   "size": 4056626,
    "versions": [
     {
-     "version": "0.9.74",
-     "date": "2026-12-17T12:20:40Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-     "size": 4032978
+     "version": "0.9.75",
+     "date": "2026-12-18T17:00:09Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+     "size": 4056626
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
@@ -329,16 +329,16 @@
    "appID": "com.javdb.avplay2",
    "developerName": "JavRocket",
    "localizedDescription": "",
-   "version": "2.3.3",
-   "versionDate": "2026-12-16T08:42:27Z",
-   "downloadURL": "https://dl.javrocket.top/v2.3.3/2030303/AvPlay-2.3.3.ipa",
-   "size": 23481585,
+   "version": "2.3.4",
+   "versionDate": "2026-12-18T22:09:38Z",
+   "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa",
+   "size": 23481705,
    "versions": [
     {
-     "version": "2.3.3",
-     "date": "2026-12-16T08:42:27Z",
-     "downloadURL": "https://dl.javrocket.top/v2.3.3/2030303/AvPlay-2.3.3.ipa",
-     "size": 23481585
+     "version": "2.3.4",
+     "date": "2026-12-18T22:09:38Z",
+     "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa",
+     "size": 23481705
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/AvPlay.png"
