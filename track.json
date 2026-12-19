@@ -24,6 +24,7 @@
     {"name": "YouTube", "bundleIdentifier": "com.google.ios.youtube", "type": "upstream-json", "url": "https://raw.githubusercontent.com/iyanmahbub/OmniSource/main/api/v2/apps/uyouenhanced/versions.json", "icon": "YouTube.png", "developer": "OmniSource", "note": "uYouEnhanced 渠道（OmniSource 托管）；备选 fork：asjrx/ASJTube、mrdrvt99/YouProEXTRA、itzzace/ytkace；跨 fork 更新会丢 tweak 设置"},
     {"name": "LiveContainer Ultimate", "bundleIdentifier": "com.kdt.livecontainer", "repo": "123huaiyy/LiveContainer-Ultimate", "assetRegex": "-Ultimate\\.ipa$", "tagRegex": "v(.+)-ultimate", "icon": "LiveContainerUltimate.png", "note": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装"},
     {"name": "液态玻璃助手", "bundleIdentifier": "com.zhosix.glass", "repo": "zhosix/LiquidGlassHelper", "assetRegex": "\\.ipa$", "icon": "LiquidGlassHelper.png"},
-    {"name": "聚合助手", "bundleIdentifier": "com.nailongpocket.probe", "repo": "iosjs520/JuheAssistant", "assetRegex": "\\.ipa$", "icon": "JuheAssistant.png"}
+    {"name": "聚合助手", "bundleIdentifier": "com.nailongpocket.probe", "repo": "iosjs520/JuheAssistant", "assetRegex": "\\.ipa$", "icon": "JuheAssistant.png"},
+    {"name": "JavDB", "bundleIdentifier": "com.javdb6.com", "repo": "bdvajstudio/javdb", "assetRegex": "\\.ipa$", "icon": "JavDB.png", "note": "JavDB 官方 app：最全成人影片数据库，覆盖有码/无码/欧美/动漫/FC2，带演员库与磁力链接"}
   ]
 }

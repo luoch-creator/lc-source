@@ -422,6 +422,26 @@
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/JuheAssistant.png"
+  },
+  {
+   "name": "JavDB",
+   "bundleIdentifier": "com.javdb6.com",
+   "appID": "com.javdb6.com",
+   "developerName": "bdvajstudio",
+   "localizedDescription": "JavDB 官方 app：最全成人影片数据库，覆盖有码/无码/欧美/动漫/FC2，带演员库与磁力链接",
+   "version": "1.9.44",
+   "versionDate": "2026-12-10T01:11:41Z",
+   "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.44/jdb_official_v1.9.44.21.ipa",
+   "size": 14682731,
+   "versions": [
+    {
+     "version": "1.9.44",
+     "date": "2026-12-10T01:11:41Z",
+     "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.44/jdb_official_v1.9.44.21.ipa",
+     "size": 14682731
+    }
+   ],
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/JavDB.png"
   }
  ]
 }
