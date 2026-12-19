@@ -330,13 +330,13 @@
    "developerName": "JavRocket",
    "localizedDescription": "",
    "version": "2.3.4",
-   "versionDate": "2026-12-18T22:09:38Z",
+   "versionDate": "2026-12-19T08:29:44Z",
    "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa",
    "size": 23481705,
    "versions": [
     {
      "version": "2.3.4",
-     "date": "2026-12-18T22:09:38Z",
+     "date": "2026-12-19T08:29:44Z",
      "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa",
      "size": 23481705
     }
@@ -382,6 +382,26 @@
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
+  },
+  {
+   "name": "液态玻璃助手",
+   "bundleIdentifier": "com.zhosix.glass",
+   "appID": "com.zhosix.glass",
+   "developerName": "zhosix",
+   "localizedDescription": "",
+   "version": "1.0.3",
+   "versionDate": "2026-12-17T13:54:26Z",
+   "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.3/LiquidGlassHelper-1.0.3.ipa",
+   "size": 1937676,
+   "versions": [
+    {
+     "version": "1.0.3",
+     "date": "2026-12-17T13:54:26Z",
+     "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.3/LiquidGlassHelper-1.0.3.ipa",
+     "size": 1937676
+    }
+   ],
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiquidGlassHelper.png"
   }
  ]
 }
