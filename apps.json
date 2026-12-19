@@ -402,6 +402,26 @@
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiquidGlassHelper.png"
+  },
+  {
+   "name": "聚合助手",
+   "bundleIdentifier": "com.nailongpocket.probe",
+   "appID": "com.nailongpocket.probe",
+   "developerName": "iosjs520",
+   "localizedDescription": "",
+   "version": "3.2.26",
+   "versionDate": "2026-12-16T18:05:16Z",
+   "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.26/JuheAssistant-3.2.26-unsigned.ipa",
+   "size": 1615780,
+   "versions": [
+    {
+     "version": "3.2.26",
+     "date": "2026-12-16T18:05:16Z",
+     "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.26/JuheAssistant-3.2.26-unsigned.ipa",
+     "size": 1615780
+    }
+   ],
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/JuheAssistant.png"
   }
  ]
 }

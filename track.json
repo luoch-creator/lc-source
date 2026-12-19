@@ -23,6 +23,7 @@
     {"name": "AvPlay", "bundleIdentifier": "com.javdb.avplay2", "type": "html-url", "url": "https://www.javrocket.top/", "urlRegex": "https://dl\\.javrocket\\.top/[^\"' ]+\\.ipa", "versionFromUrlRegex": "/v([0-9.]+)/", "icon": "AvPlay.png", "developer": "JavRocket"},
     {"name": "YouTube", "bundleIdentifier": "com.google.ios.youtube", "type": "upstream-json", "url": "https://raw.githubusercontent.com/iyanmahbub/OmniSource/main/api/v2/apps/uyouenhanced/versions.json", "icon": "YouTube.png", "developer": "OmniSource", "note": "uYouEnhanced 渠道（OmniSource 托管）；备选 fork：asjrx/ASJTube、mrdrvt99/YouProEXTRA、itzzace/ytkace；跨 fork 更新会丢 tweak 设置"},
     {"name": "LiveContainer Ultimate", "bundleIdentifier": "com.kdt.livecontainer", "repo": "123huaiyy/LiveContainer-Ultimate", "assetRegex": "-Ultimate\\.ipa$", "tagRegex": "v(.+)-ultimate", "icon": "LiveContainerUltimate.png", "note": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装"},
-    {"name": "液态玻璃助手", "bundleIdentifier": "com.zhosix.glass", "repo": "zhosix/LiquidGlassHelper", "assetRegex": "\\.ipa$", "icon": "LiquidGlassHelper.png"}
+    {"name": "液态玻璃助手", "bundleIdentifier": "com.zhosix.glass", "repo": "zhosix/LiquidGlassHelper", "assetRegex": "\\.ipa$", "icon": "LiquidGlassHelper.png"},
+    {"name": "聚合助手", "bundleIdentifier": "com.nailongpocket.probe", "repo": "iosjs520/JuheAssistant", "assetRegex": "\\.ipa$", "icon": "JuheAssistant.png"}
   ]
 }
