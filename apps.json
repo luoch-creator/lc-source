@@ -9,16 +9,16 @@
    "appID": "com.example.kazumi",
    "developerName": "Predidit",
    "localizedDescription": "",
-   "version": "2.5.0",
-   "versionDate": "2026-12-13T11:51:25Z",
-   "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-   "size": 30666036,
+   "version": "2.5.1",
+   "versionDate": "2026-12-21T12:39:03Z",
+   "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+   "size": 31561544,
    "versions": [
     {
-     "version": "2.5.0",
-     "date": "2026-12-13T11:51:25Z",
-     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-     "size": 30666036
+     "version": "2.5.1",
+     "date": "2026-12-21T12:39:03Z",
+     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+     "size": 31561544
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Kazumi.png"
@@ -129,16 +129,16 @@
    "appID": "com.hghubx.app",
    "developerName": "zxsos",
    "localizedDescription": "",
-   "version": "3.8.2",
-   "versionDate": "2026-12-11T17:11:25Z",
-   "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-   "size": 8061957,
+   "version": "3.9.2",
+   "versionDate": "2026-12-21T13:01:23Z",
+   "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+   "size": 8202814,
    "versions": [
     {
-     "version": "3.8.2",
-     "date": "2026-12-11T17:11:25Z",
-     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-     "size": 8061957
+     "version": "3.9.2",
+     "date": "2026-12-21T13:01:23Z",
+     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+     "size": 8202814
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhubX.png"
@@ -409,16 +409,16 @@
    "appID": "com.nailongpocket.probe",
    "developerName": "iosjs520",
    "localizedDescription": "",
-   "version": "3.2.26",
-   "versionDate": "2026-12-16T18:05:16Z",
-   "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.26/JuheAssistant-3.2.26-unsigned.ipa",
-   "size": 1615780,
+   "version": "3.2.31",
+   "versionDate": "2026-12-21T08:03:37Z",
+   "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.31/JuheAssistant-3.2.31-unsigned.ipa",
+   "size": 1690588,
    "versions": [
     {
-     "version": "3.2.26",
-     "date": "2026-12-16T18:05:16Z",
-     "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.26/JuheAssistant-3.2.26-unsigned.ipa",
-     "size": 1615780
+     "version": "3.2.31",
+     "date": "2026-12-21T08:03:37Z",
+     "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.31/JuheAssistant-3.2.31-unsigned.ipa",
+     "size": 1690588
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/JuheAssistant.png"
