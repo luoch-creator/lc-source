@@ -69,16 +69,16 @@
    "appID": "com.huami.gestultx",
    "developerName": "huami1314",
    "localizedDescription": "repo 1.1.1 落后已装 1.1.5，等上游追上",
-   "version": "1.2.0",
-   "versionDate": "2026-12-22T13:32:33Z",
-   "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-   "size": 7135513,
+   "version": "1.2.4",
+   "versionDate": "2026-12-22T17:32:00Z",
+   "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+   "size": 7142403,
    "versions": [
     {
-     "version": "1.2.0",
-     "date": "2026-12-22T13:32:33Z",
-     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-     "size": 7135513
+     "version": "1.2.4",
+     "date": "2026-12-22T17:32:00Z",
+     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+     "size": 7142403
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/GestaltX.png"
@@ -229,16 +229,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.18.0",
-   "versionDate": "2026-12-22T06:35:38Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
-   "size": 20669375,
+   "version": "0.18.1",
+   "versionDate": "2026-12-22T18:20:19Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa",
+   "size": 20988932,
    "versions": [
     {
-     "version": "0.18.0",
-     "date": "2026-12-22T06:35:38Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
-     "size": 20669375
+     "version": "0.18.1",
+     "date": "2026-12-22T18:20:19Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa",
+     "size": 20988932
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
