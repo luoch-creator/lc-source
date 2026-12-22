@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.80",
-   "versionDate": "2026-12-20T15:32:46Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-   "size": 4250537,
+   "version": "0.9.90",
+   "versionDate": "2026-12-22T12:24:13Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+   "size": 4304521,
    "versions": [
     {
-     "version": "0.9.80",
-     "date": "2026-12-20T15:32:46Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-     "size": 4250537
+     "version": "0.9.90",
+     "date": "2026-12-22T12:24:13Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+     "size": 4304521
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
@@ -69,16 +69,16 @@
    "appID": "com.huami.gestultx",
    "developerName": "huami1314",
    "localizedDescription": "repo 1.1.1 落后已装 1.1.5，等上游追上",
-   "version": "1.1.1",
-   "versionDate": "2026-11-13T16:46:05Z",
-   "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-   "size": 6774794,
+   "version": "1.2.0",
+   "versionDate": "2026-12-22T13:32:33Z",
+   "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
+   "size": 7135513,
    "versions": [
     {
-     "version": "1.1.1",
-     "date": "2026-11-13T16:46:05Z",
-     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-     "size": 6774794
+     "version": "1.2.0",
+     "date": "2026-12-22T13:32:33Z",
+     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
+     "size": 7135513
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/GestaltX.png"
@@ -229,16 +229,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.17.6",
-   "versionDate": "2026-12-21T17:54:23Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.6/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
-   "size": 20532342,
+   "version": "0.18.0",
+   "versionDate": "2026-12-22T06:35:38Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
+   "size": 20669375,
    "versions": [
     {
-     "version": "0.17.6",
-     "date": "2026-12-21T17:54:23Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.6/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
-     "size": 20532342
+     "version": "0.18.0",
+     "date": "2026-12-22T06:35:38Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
+     "size": 20669375
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
@@ -389,16 +389,16 @@
    "appID": "com.zhosix.glass",
    "developerName": "zhosix",
    "localizedDescription": "",
-   "version": "1.0.5",
-   "versionDate": "2026-12-19T18:29:14Z",
-   "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa",
-   "size": 1938883,
+   "version": "1.0.6",
+   "versionDate": "2026-12-22T03:49:57Z",
+   "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa",
+   "size": 1959221,
    "versions": [
     {
-     "version": "1.0.5",
-     "date": "2026-12-19T18:29:14Z",
-     "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa",
-     "size": 1938883
+     "version": "1.0.6",
+     "date": "2026-12-22T03:49:57Z",
+     "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa",
+     "size": 1959221
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiquidGlassHelper.png"
@@ -429,16 +429,16 @@
    "appID": "com.javdb6.com",
    "developerName": "bdvajstudio",
    "localizedDescription": "JavDB 官方 app：最全成人影片数据库，覆盖有码/无码/欧美/动漫/FC2，带演员库与磁力链接",
-   "version": "1.9.44",
-   "versionDate": "2026-12-10T01:11:41Z",
-   "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.44/jdb_official_v1.9.44.21.ipa",
-   "size": 14682731,
+   "version": "1.9.46",
+   "versionDate": "2026-12-22T11:09:02Z",
+   "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+   "size": 14724142,
    "versions": [
     {
-     "version": "1.9.44",
-     "date": "2026-12-10T01:11:41Z",
-     "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.44/jdb_official_v1.9.44.21.ipa",
-     "size": 14682731
+     "version": "1.9.46",
+     "date": "2026-12-22T11:09:02Z",
+     "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+     "size": 14724142
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/JavDB.png"
