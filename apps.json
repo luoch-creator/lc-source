@@ -229,16 +229,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.17.5",
-   "versionDate": "2026-12-20T03:45:34Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.5/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
-   "size": 20459956,
+   "version": "0.17.6",
+   "versionDate": "2026-12-21T17:54:23Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.6/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
+   "size": 20532342,
    "versions": [
     {
-     "version": "0.17.5",
-     "date": "2026-12-20T03:45:34Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.5/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
-     "size": 20459956
+     "version": "0.17.6",
+     "date": "2026-12-21T17:54:23Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.6/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
+     "size": 20532342
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
