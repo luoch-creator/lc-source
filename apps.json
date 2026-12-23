@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.90",
-   "versionDate": "2026-12-22T12:24:13Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-   "size": 4304521,
+   "version": "0.9.91",
+   "versionDate": "2026-12-23T14:59:39Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+   "size": 4370774,
    "versions": [
     {
-     "version": "0.9.90",
-     "date": "2026-12-22T12:24:13Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-     "size": 4304521
+     "version": "0.9.91",
+     "date": "2026-12-23T14:59:39Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+     "size": 4370774
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
@@ -89,16 +89,16 @@
    "appID": "com.jbdotparty.Erosion",
    "developerName": "Kianuni",
    "localizedDescription": "备选 jailbreakdotparty/Erosion（同 bundle id）",
-   "version": "1.0.12",
-   "versionDate": "2026-12-23T05:14:41Z",
-   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-   "size": 7186804,
+   "version": "1.0.13",
+   "versionDate": "2026-12-23T14:54:03Z",
+   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+   "size": 7195573,
    "versions": [
     {
-     "version": "1.0.12",
-     "date": "2026-12-23T05:14:41Z",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-     "size": 7186804
+     "version": "1.0.13",
+     "date": "2026-12-23T14:54:03Z",
+     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+     "size": 7195573
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Erosion.png"
@@ -209,16 +209,16 @@
    "appID": "local.xchat.transfer",
    "developerName": "yangokok886",
    "localizedDescription": "新 release 不带 ipa 时自动回退上一个带 ipa 的",
-   "version": "1.0.5",
-   "versionDate": "2026-12-21T01:31:56Z",
-   "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.5/WCMigrate-1.0.5-sdk27.3-adhoc.ipa",
-   "size": 2001276,
+   "version": "1.0.5-build35",
+   "versionDate": "2026-12-23T14:22:09Z",
+   "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.5-build35/WCMigrate-1.0.5-build35-rename-recovery-sdk27.3-adhoc.ipa",
+   "size": 2028469,
    "versions": [
     {
-     "version": "1.0.5",
-     "date": "2026-12-21T01:31:56Z",
-     "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.5/WCMigrate-1.0.5-sdk27.3-adhoc.ipa",
-     "size": 2001276
+     "version": "1.0.5-build35",
+     "date": "2026-12-23T14:22:09Z",
+     "downloadURL": "https://github.com/yangokok886/WCMigrate/releases/download/v1.0.5-build35/WCMigrate-1.0.5-build35-rename-recovery-sdk27.3-adhoc.ipa",
+     "size": 2028469
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WCMigrate.png"
