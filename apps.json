@@ -89,16 +89,16 @@
    "appID": "com.jbdotparty.Erosion",
    "developerName": "Kianuni",
    "localizedDescription": "备选 jailbreakdotparty/Erosion（同 bundle id）",
-   "version": "1.0.11",
-   "versionDate": "2026-12-16T03:08:01Z",
-   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-   "size": 7104594,
+   "version": "1.0.12",
+   "versionDate": "2026-12-23T05:14:41Z",
+   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+   "size": 7186804,
    "versions": [
     {
-     "version": "1.0.11",
-     "date": "2026-12-16T03:08:01Z",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-     "size": 7104594
+     "version": "1.0.12",
+     "date": "2026-12-23T05:14:41Z",
+     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+     "size": 7186804
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Erosion.png"
@@ -129,16 +129,16 @@
    "appID": "com.hghubx.app",
    "developerName": "zxsos",
    "localizedDescription": "",
-   "version": "3.9.2",
-   "versionDate": "2026-12-21T13:01:23Z",
-   "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
-   "size": 8202814,
+   "version": "3.9.3",
+   "versionDate": "2026-12-23T01:06:10Z",
+   "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+   "size": 8208212,
    "versions": [
     {
-     "version": "3.9.2",
-     "date": "2026-12-21T13:01:23Z",
-     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
-     "size": 8202814
+     "version": "3.9.3",
+     "date": "2026-12-23T01:06:10Z",
+     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+     "size": 8208212
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhubX.png"
