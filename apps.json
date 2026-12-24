@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.91",
-   "versionDate": "2026-12-23T14:59:39Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-   "size": 4370774,
+   "version": "0.9.92",
+   "versionDate": "2026-12-24T13:22:11Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+   "size": 4390961,
    "versions": [
     {
-     "version": "0.9.91",
-     "date": "2026-12-23T14:59:39Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-     "size": 4370774
+     "version": "0.9.92",
+     "date": "2026-12-24T13:22:11Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+     "size": 4390961
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
@@ -89,16 +89,16 @@
    "appID": "com.jbdotparty.Erosion",
    "developerName": "Kianuni",
    "localizedDescription": "备选 jailbreakdotparty/Erosion（同 bundle id）",
-   "version": "1.0.17",
-   "versionDate": "2026-12-24T04:32:20Z",
-   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
-   "size": 7485332,
+   "version": "1.0.19",
+   "versionDate": "2026-12-24T08:36:10Z",
+   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+   "size": 7494917,
    "versions": [
     {
-     "version": "1.0.17",
-     "date": "2026-12-24T04:32:20Z",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
-     "size": 7485332
+     "version": "1.0.19",
+     "date": "2026-12-24T08:36:10Z",
+     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+     "size": 7494917
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Erosion.png"
@@ -169,16 +169,16 @@
    "appID": "com.qingtang.3106",
    "developerName": "QuinnTangO",
    "localizedDescription": "已装 3.2.12 与上游持平",
-   "version": "3.2.12",
-   "versionDate": "2026-11-27T05:44:00Z",
-   "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
-   "size": 6282387,
+   "version": "3.2.13",
+   "versionDate": "2026-12-24T10:01:36Z",
+   "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.13/3106-3.2.13-unsigned.ipa",
+   "size": 8962339,
    "versions": [
     {
-     "version": "3.2.12",
-     "date": "2026-11-27T05:44:00Z",
-     "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
-     "size": 6282387
+     "version": "3.2.13",
+     "date": "2026-12-24T10:01:36Z",
+     "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.13/3106-3.2.13-unsigned.ipa",
+     "size": 8962339
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/3106.png"
