@@ -89,16 +89,16 @@
    "appID": "com.jbdotparty.Erosion",
    "developerName": "Kianuni",
    "localizedDescription": "备选 jailbreakdotparty/Erosion（同 bundle id）",
-   "version": "1.0.13",
-   "versionDate": "2026-12-23T14:54:03Z",
-   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
-   "size": 7195573,
+   "version": "1.0.17",
+   "versionDate": "2026-12-24T04:32:20Z",
+   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
+   "size": 7485332,
    "versions": [
     {
-     "version": "1.0.13",
-     "date": "2026-12-23T14:54:03Z",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
-     "size": 7195573
+     "version": "1.0.17",
+     "date": "2026-12-24T04:32:20Z",
+     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
+     "size": 7485332
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Erosion.png"
