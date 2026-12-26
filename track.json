@@ -5,7 +5,6 @@
   "iconURLPrefix": "https://github.com/luoch-creator/lc-source/releases/download/source",
   "apps": [
     {"name": "Kazumi", "bundleIdentifier": "com.example.kazumi", "repo": "Predidit/Kazumi", "assetRegex": "\\.ipa$", "icon": "Kazumi.png"},
-    {"name": "HGhub", "bundleIdentifier": "com.hghub.player", "repo": "Minireel/HGhub", "assetRegex": "\\.ipa$", "icon": "HGhub.png"},
     {"name": "WQ Files", "bundleIdentifier": "cz.kolbi.wqfiles", "repo": "kolbicz/WQFiles", "assetRegex": "\\.ipa$", "icon": "WQFiles.png"},
     {"name": "GestaltX", "bundleIdentifier": "com.huami.gestultx", "repo": "huami1314/GestaltX", "assetRegex": "\\.ipa$", "icon": "GestaltX.png", "note": "repo 1.1.1 落后已装 1.1.5，等上游追上"},
     {"name": "Erosion", "bundleIdentifier": "com.jbdotparty.Erosion", "repo": "Kianuni/Erosion-CN", "assetRegex": "\\.ipa$", "icon": "Erosion.png", "note": "备选 jailbreakdotparty/Erosion（同 bundle id）"},

@@ -24,26 +24,6 @@
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Kazumi.png"
   },
   {
-   "name": "HGhub",
-   "bundleIdentifier": "com.hghub.player",
-   "appID": "com.hghub.player",
-   "developerName": "Minireel",
-   "localizedDescription": "",
-   "version": "0.0.11",
-   "versionDate": "2026-12-14T10:22:32Z",
-   "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
-   "size": 5922618,
-   "versions": [
-    {
-     "version": "0.0.11",
-     "date": "2026-12-14T10:22:32Z",
-     "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
-     "size": 5922618
-    }
-   ],
-   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhub.png"
-  },
-  {
    "name": "WQ Files",
    "bundleIdentifier": "cz.kolbi.wqfiles",
    "appID": "cz.kolbi.wqfiles",
