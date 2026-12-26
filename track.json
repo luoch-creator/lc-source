@@ -5,11 +5,11 @@
   "iconURLPrefix": "https://github.com/luoch-creator/lc-source/releases/download/source",
   "apps": [
     {"name": "Kazumi", "bundleIdentifier": "com.example.kazumi", "repo": "Predidit/Kazumi", "assetRegex": "\\.ipa$", "icon": "Kazumi.png"},
+    {"name": "HGhub", "bundleIdentifier": "com.hghub.player", "repo": "Minireel/HGhub", "assetRegex": "\\.ipa$", "icon": "HGhub.png"},
     {"name": "WQ Files", "bundleIdentifier": "cz.kolbi.wqfiles", "repo": "kolbicz/WQFiles", "assetRegex": "\\.ipa$", "icon": "WQFiles.png"},
     {"name": "GestaltX", "bundleIdentifier": "com.huami.gestultx", "repo": "huami1314/GestaltX", "assetRegex": "\\.ipa$", "icon": "GestaltX.png", "note": "repo 1.1.1 落后已装 1.1.5，等上游追上"},
     {"name": "Erosion", "bundleIdentifier": "com.jbdotparty.Erosion", "repo": "Kianuni/Erosion-CN", "assetRegex": "\\.ipa$", "icon": "Erosion.png", "note": "备选 jailbreakdotparty/Erosion（同 bundle id）"},
     {"name": "Camlo", "bundleIdentifier": "com.kianuni.Camlo", "repo": "Kianuni/Camlo", "assetRegex": "\\.ipa$", "icon": "Camlo.png"},
-    {"name": "HGhubX", "bundleIdentifier": "com.hghubx.app", "repo": "zxsos/HGhubX", "assetRegex": "\\.ipa$", "icon": "HGhubX.png"},
     {"name": "微信实验室", "bundleIdentifier": "com.huami.wclab", "repo": "huami1314/WCLab", "assetRegex": "\\.ipa$", "icon": "WCLab.png"},
     {"name": "3106", "bundleIdentifier": "com.qingtang.3106", "repo": "QuinnTangO/3106", "assetRegex": "\\.ipa$", "icon": "3106.png", "note": "已装 3.2.12 与上游持平"},
     {"name": "微信玻璃开关", "bundleIdentifier": "com.example.wcduoglass", "repo": "QQ1828848182/WCDuoGlass-Hotd0g", "assetRegex": "\\.ipa$", "icon": "WCDuoGlass.png", "note": "上游 2.1.0，已装 2.0.9"},

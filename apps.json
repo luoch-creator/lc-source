@@ -24,6 +24,26 @@
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Kazumi.png"
   },
   {
+   "name": "HGhub",
+   "bundleIdentifier": "com.hghub.player",
+   "appID": "com.hghub.player",
+   "developerName": "Minireel",
+   "localizedDescription": "",
+   "version": "0.0.11",
+   "versionDate": "2026-12-14T10:22:32Z",
+   "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+   "size": 5922618,
+   "versions": [
+    {
+     "version": "0.0.11",
+     "date": "2026-12-14T10:22:32Z",
+     "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+     "size": 5922618
+    }
+   ],
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhub.png"
+  },
+  {
    "name": "WQ Files",
    "bundleIdentifier": "cz.kolbi.wqfiles",
    "appID": "cz.kolbi.wqfiles",
@@ -102,26 +122,6 @@
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Camlo.png"
-  },
-  {
-   "name": "HGhubX",
-   "bundleIdentifier": "com.hghubx.app",
-   "appID": "com.hghubx.app",
-   "developerName": "zxsos",
-   "localizedDescription": "",
-   "version": "3.9.3",
-   "versionDate": "2026-12-23T01:06:10Z",
-   "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
-   "size": 8208212,
-   "versions": [
-    {
-     "version": "3.9.3",
-     "date": "2026-12-23T01:06:10Z",
-     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
-     "size": 8208212
-    }
-   ],
-   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhubX.png"
   },
   {
    "name": "微信实验室",
