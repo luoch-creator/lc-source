@@ -284,26 +284,6 @@
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Applesauce.png"
   },
   {
-   "name": "Gester",
-   "bundleIdentifier": "com.kamui.escape",
-   "appID": "com.kamui.escape",
-   "developerName": "sasobhabha",
-   "localizedDescription": "tag 是假 v1，版本号从 ipa 文件名取",
-   "version": "2.4.1",
-   "versionDate": "2026-11-08T21:48:08Z",
-   "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
-   "size": 4322369,
-   "versions": [
-    {
-     "version": "2.4.1",
-     "date": "2026-11-08T21:48:08Z",
-     "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
-     "size": 4322369
-    }
-   ],
-   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Gester.png"
-  },
-  {
    "name": "iPadn",
    "bundleIdentifier": "app.local.iPadn",
    "appID": "app.local.iPadn",
@@ -442,6 +422,26 @@
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/JavDB.png"
+  },
+  {
+   "name": "AdLock",
+   "bundleIdentifier": "com.muzifafa.adlock",
+   "appID": "com.muzifafa.adlock",
+   "developerName": "muzifafa",
+   "localizedDescription": "Erosion 开屏广告封锁的 iOS 27.3 修复版（hotd0g 链，原 worse_query 已失效）；非通配证书签名需把 Bundle ID 改成证书后缀，且与同证书其它 hotd0g 工具互相覆盖",
+   "version": "1.0",
+   "versionDate": "2026-12-19T17:45:11Z",
+   "downloadURL": "https://github.com/muzifafa/adlock-hotd0g/releases/download/v1.0/AdLock-unsigned.ipa",
+   "size": 708895,
+   "versions": [
+    {
+     "version": "1.0",
+     "date": "2026-12-19T17:45:11Z",
+     "downloadURL": "https://github.com/muzifafa/adlock-hotd0g/releases/download/v1.0/AdLock-unsigned.ipa",
+     "size": 708895
+    }
+   ],
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/AdLock.png"
   }
  ]
 }
