@@ -422,6 +422,26 @@
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/AdLock.png"
+  },
+  {
+   "name": "Samae",
+   "bundleIdentifier": "com.hitori.samae",
+   "appID": "com.hitori.samae",
+   "developerName": "Mikasa-san",
+   "localizedDescription": "",
+   "version": "2.7.1",
+   "versionDate": "2026-12-22T15:27:07Z",
+   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+   "size": 8638961,
+   "versions": [
+    {
+     "version": "2.7.1",
+     "date": "2026-12-22T15:27:07Z",
+     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+     "size": 8638961
+    }
+   ],
+   "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Samae.png"
   }
  ]
 }
