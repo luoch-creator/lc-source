@@ -209,16 +209,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.18.4",
-   "versionDate": "2026-12-26T21:14:34Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
-   "size": 21482863,
+   "version": "0.18.5",
+   "versionDate": "2026-12-27T10:14:04Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
+   "size": 21642850,
    "versions": [
     {
-     "version": "0.18.4",
-     "date": "2026-12-26T21:14:34Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
-     "size": 21482863
+     "version": "0.18.5",
+     "date": "2026-12-27T10:14:04Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
+     "size": 21642850
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
@@ -429,16 +429,16 @@
    "appID": "com.hitori.samae",
    "developerName": "Mikasa-san",
    "localizedDescription": "",
-   "version": "2.7.1",
-   "versionDate": "2026-12-22T15:27:07Z",
-   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-   "size": 8638961,
+   "version": "3.0.2",
+   "versionDate": "2026-12-27T13:17:34Z",
+   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+   "size": 17634007,
    "versions": [
     {
-     "version": "2.7.1",
-     "date": "2026-12-22T15:27:07Z",
-     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-     "size": 8638961
+     "version": "3.0.2",
+     "date": "2026-12-27T13:17:34Z",
+     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+     "size": 17634007
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Samae.png"
