@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.93",
-   "versionDate": "2026-12-25T22:20:46Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-   "size": 4409193,
+   "version": "0.9.94",
+   "versionDate": "2026-12-27T15:44:10Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+   "size": 4429123,
    "versions": [
     {
-     "version": "0.9.93",
-     "date": "2026-12-25T22:20:46Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-     "size": 4409193
+     "version": "0.9.94",
+     "date": "2026-12-27T15:44:10Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+     "size": 4429123
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
@@ -209,16 +209,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.18.5",
-   "versionDate": "2026-12-27T10:14:04Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
-   "size": 21642850,
+   "version": "0.18.6",
+   "versionDate": "2026-12-27T19:14:19Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
+   "size": 21905095,
    "versions": [
     {
-     "version": "0.18.5",
-     "date": "2026-12-27T10:14:04Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
-     "size": 21642850
+     "version": "0.18.6",
+     "date": "2026-12-27T19:14:19Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
+     "size": 21905095
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
