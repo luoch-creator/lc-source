@@ -29,16 +29,16 @@
    "appID": "com.hghub.player",
    "developerName": "Minireel",
    "localizedDescription": "",
-   "version": "0.0.11",
-   "versionDate": "2026-12-14T10:22:32Z",
-   "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
-   "size": 5922618,
+   "version": "0.0.12",
+   "versionDate": "2026-12-28T02:55:19Z",
+   "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.12/HGhub_0.0.12_ios.ipa",
+   "size": 5904605,
    "versions": [
     {
-     "version": "0.0.11",
-     "date": "2026-12-14T10:22:32Z",
-     "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
-     "size": 5922618
+     "version": "0.0.12",
+     "date": "2026-12-28T02:55:19Z",
+     "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.12/HGhub_0.0.12_ios.ipa",
+     "size": 5904605
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HGhub.png"
@@ -149,16 +149,16 @@
    "appID": "com.qingtang.3106",
    "developerName": "QuinnTangO",
    "localizedDescription": "已装 3.2.12 与上游持平",
-   "version": "3.2.13",
-   "versionDate": "2026-12-24T10:01:36Z",
-   "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.13/3106-3.2.13-unsigned.ipa",
-   "size": 8962339,
+   "version": "3.2.14",
+   "versionDate": "2026-12-28T04:20:48Z",
+   "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.14/3106-3.2.14-unsigned.ipa",
+   "size": 8988002,
    "versions": [
     {
-     "version": "3.2.13",
-     "date": "2026-12-24T10:01:36Z",
-     "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.13/3106-3.2.13-unsigned.ipa",
-     "size": 8962339
+     "version": "3.2.14",
+     "date": "2026-12-28T04:20:48Z",
+     "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.14/3106-3.2.14-unsigned.ipa",
+     "size": 8988002
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/3106.png"
@@ -329,16 +329,16 @@
    "appID": "com.kdt.livecontainer",
    "developerName": "123huaiyy",
    "localizedDescription": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装",
-   "version": "3.8.15.6",
-   "versionDate": "2026-12-16T04:47:17Z",
-   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.6-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-   "size": 81999475,
+   "version": "3.8.18.1",
+   "versionDate": "2026-12-28T03:40:13Z",
+   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.1-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+   "size": 87008275,
    "versions": [
     {
-     "version": "3.8.15.6",
-     "date": "2026-12-16T04:47:17Z",
-     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.15.6-ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-     "size": 81999475
+     "version": "3.8.18.1",
+     "date": "2026-12-28T03:40:13Z",
+     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.1-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+     "size": 87008275
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
