@@ -9,16 +9,16 @@
    "appID": "com.example.kazumi",
    "developerName": "Predidit",
    "localizedDescription": "",
-   "version": "2.5.1",
-   "versionDate": "2026-12-21T12:39:03Z",
-   "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-   "size": 31561544,
+   "version": "2.5.2",
+   "versionDate": "2026-12-28T12:51:57Z",
+   "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+   "size": 31508308,
    "versions": [
     {
-     "version": "2.5.1",
-     "date": "2026-12-21T12:39:03Z",
-     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-     "size": 31561544
+     "version": "2.5.2",
+     "date": "2026-12-28T12:51:57Z",
+     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+     "size": 31508308
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Kazumi.png"
@@ -49,16 +49,16 @@
    "appID": "cz.kolbi.wqfiles",
    "developerName": "kolbicz",
    "localizedDescription": "",
-   "version": "0.9.94",
-   "versionDate": "2026-12-27T15:44:10Z",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
-   "size": 4429123,
+   "version": "0.9.95",
+   "versionDate": "2026-12-28T20:18:21Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+   "size": 4448155,
    "versions": [
     {
-     "version": "0.9.94",
-     "date": "2026-12-27T15:44:10Z",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
-     "size": 4429123
+     "version": "0.9.95",
+     "date": "2026-12-28T20:18:21Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+     "size": 4448155
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WQFiles.png"
@@ -329,16 +329,16 @@
    "appID": "com.kdt.livecontainer",
    "developerName": "123huaiyy",
    "localizedDescription": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装",
-   "version": "3.8.18.1",
-   "versionDate": "2026-12-28T03:40:13Z",
-   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.1-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
-   "size": 87008275,
+   "version": "3.8.18.3",
+   "versionDate": "2026-12-28T09:42:31Z",
+   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.3-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+   "size": 87056766,
    "versions": [
     {
-     "version": "3.8.18.1",
-     "date": "2026-12-28T03:40:13Z",
-     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.1-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
-     "size": 87008275
+     "version": "3.8.18.3",
+     "date": "2026-12-28T09:42:31Z",
+     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.3-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+     "size": 87056766
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
@@ -389,16 +389,16 @@
    "appID": "com.javdb6.com",
    "developerName": "bdvajstudio",
    "localizedDescription": "JavDB 官方 app：最全成人影片数据库，覆盖有码/无码/欧美/动漫/FC2，带演员库与磁力链接",
-   "version": "1.9.46",
-   "versionDate": "2026-12-22T11:09:02Z",
-   "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
-   "size": 14724142,
+   "version": "1.9.47",
+   "versionDate": "2026-12-28T07:55:11Z",
+   "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
+   "size": 14786667,
    "versions": [
     {
-     "version": "1.9.46",
-     "date": "2026-12-22T11:09:02Z",
-     "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
-     "size": 14724142
+     "version": "1.9.47",
+     "date": "2026-12-28T07:55:11Z",
+     "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
+     "size": 14786667
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/JavDB.png"
