@@ -332,13 +332,13 @@
    "version": "3.8.18.3",
    "versionDate": "2026-12-28T09:42:31Z",
    "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.3-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
-   "size": 87056766,
+   "size": 87059840,
    "versions": [
     {
      "version": "3.8.18.3",
      "date": "2026-12-28T09:42:31Z",
      "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.3-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
-     "size": 87056766
+     "size": 87059840
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
@@ -429,16 +429,16 @@
    "appID": "com.hitori.samae",
    "developerName": "Mikasa-san",
    "localizedDescription": "",
-   "version": "3.0.2",
-   "versionDate": "2026-12-27T13:17:34Z",
-   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
-   "size": 17634007,
+   "version": "3.1",
+   "versionDate": "2026-12-29T06:55:45Z",
+   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+   "size": 19092895,
    "versions": [
     {
-     "version": "3.0.2",
-     "date": "2026-12-27T13:17:34Z",
-     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
-     "size": 17634007
+     "version": "3.1",
+     "date": "2026-12-29T06:55:45Z",
+     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+     "size": 19092895
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Samae.png"
