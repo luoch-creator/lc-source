@@ -209,16 +209,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.18.6",
-   "versionDate": "2026-12-27T19:14:19Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
-   "size": 21905095,
+   "version": "0.19.1",
+   "versionDate": "2026-12-29T12:39:21Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+   "size": 22183600,
    "versions": [
     {
-     "version": "0.18.6",
-     "date": "2026-12-27T19:14:19Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
-     "size": 21905095
+     "version": "0.19.1",
+     "date": "2026-12-29T12:39:21Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+     "size": 22183600
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
@@ -329,16 +329,16 @@
    "appID": "com.kdt.livecontainer",
    "developerName": "123huaiyy",
    "localizedDescription": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装",
-   "version": "3.8.18.3",
-   "versionDate": "2026-12-28T09:42:31Z",
-   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.3-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
-   "size": 87059840,
+   "version": "3.8.18.4",
+   "versionDate": "2026-12-29T18:54:56Z",
+   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.4-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+   "size": 86958332,
    "versions": [
     {
-     "version": "3.8.18.3",
-     "date": "2026-12-28T09:42:31Z",
-     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.3-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
-     "size": 87059840
+     "version": "3.8.18.4",
+     "date": "2026-12-29T18:54:56Z",
+     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.4-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+     "size": 86958332
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
@@ -429,16 +429,16 @@
    "appID": "com.hitori.samae",
    "developerName": "Mikasa-san",
    "localizedDescription": "",
-   "version": "3.1",
-   "versionDate": "2026-12-29T06:55:45Z",
-   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
-   "size": 19092895,
+   "version": "3.3",
+   "versionDate": "2026-12-29T16:38:53Z",
+   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
+   "size": 19581879,
    "versions": [
     {
-     "version": "3.1",
-     "date": "2026-12-29T06:55:45Z",
-     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
-     "size": 19092895
+     "version": "3.3",
+     "date": "2026-12-29T16:38:53Z",
+     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
+     "size": 19581879
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Samae.png"
