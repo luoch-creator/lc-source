@@ -429,16 +429,16 @@
    "appID": "com.hitori.samae",
    "developerName": "Mikasa-san",
    "localizedDescription": "",
-   "version": "3.3",
-   "versionDate": "2026-12-29T16:38:53Z",
-   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-   "size": 19581879,
+   "version": "3.7.1",
+   "versionDate": "2026-12-30T13:25:12Z",
+   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+   "size": 20912520,
    "versions": [
     {
-     "version": "3.3",
-     "date": "2026-12-29T16:38:53Z",
-     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-     "size": 19581879
+     "version": "3.7.1",
+     "date": "2026-12-30T13:25:12Z",
+     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+     "size": 20912520
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Samae.png"
