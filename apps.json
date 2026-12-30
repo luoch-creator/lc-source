@@ -329,16 +329,16 @@
    "appID": "com.kdt.livecontainer",
    "developerName": "123huaiyy",
    "localizedDescription": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装",
-   "version": "3.8.18.4",
-   "versionDate": "2026-12-29T18:54:56Z",
-   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.4-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
-   "size": 86958332,
+   "version": "3.8.18.6",
+   "versionDate": "2026-12-30T06:36:51Z",
+   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.6-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+   "size": 86985539,
    "versions": [
     {
-     "version": "3.8.18.4",
-     "date": "2026-12-29T18:54:56Z",
-     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.4-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
-     "size": 86958332
+     "version": "3.8.18.6",
+     "date": "2026-12-30T06:36:51Z",
+     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.18.6-ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+     "size": 86985539
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
