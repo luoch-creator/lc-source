@@ -129,16 +129,16 @@
    "appID": "com.huami.wclab",
    "developerName": "huami1314",
    "localizedDescription": "",
-   "version": "2.0.5",
-   "versionDate": "2026-12-16T08:43:18Z",
-   "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-   "size": 1152643,
+   "version": "2.0.6",
+   "versionDate": "2026-12-31T08:22:18Z",
+   "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+   "size": 1164982,
    "versions": [
     {
-     "version": "2.0.5",
-     "date": "2026-12-16T08:43:18Z",
-     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-     "size": 1152643
+     "version": "2.0.6",
+     "date": "2026-12-31T08:22:18Z",
+     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+     "size": 1164982
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/WCLab.png"
@@ -149,16 +149,16 @@
    "appID": "com.qingtang.3106",
    "developerName": "QuinnTangO",
    "localizedDescription": "已装 3.2.12 与上游持平",
-   "version": "3.2.14",
-   "versionDate": "2026-12-28T04:20:48Z",
-   "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.14/3106-3.2.14-unsigned.ipa",
-   "size": 8988002,
+   "version": "3.2.15",
+   "versionDate": "2026-12-31T12:54:19Z",
+   "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.15/3106-3.2.15-unsigned.ipa",
+   "size": 8992641,
    "versions": [
     {
-     "version": "3.2.14",
-     "date": "2026-12-28T04:20:48Z",
-     "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.14/3106-3.2.14-unsigned.ipa",
-     "size": 8988002
+     "version": "3.2.15",
+     "date": "2026-12-31T12:54:19Z",
+     "downloadURL": "https://github.com/QuinnTangO/3106/releases/download/v3.2.15/3106-3.2.15-unsigned.ipa",
+     "size": 8992641
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/3106.png"
@@ -209,16 +209,16 @@
    "appID": "com.hentaipark.hentaiPark",
    "developerName": "twobirdsfly",
    "localizedDescription": "",
-   "version": "0.19.2",
-   "versionDate": "2026-12-31T02:48:13Z",
-   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
-   "size": 22833955,
+   "version": "0.20.0",
+   "versionDate": "2026-12-31T19:03:11Z",
+   "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa",
+   "size": 23413798,
    "versions": [
     {
-     "version": "0.19.2",
-     "date": "2026-12-31T02:48:13Z",
-     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
-     "size": 22833955
+     "version": "0.20.0",
+     "date": "2026-12-31T19:03:11Z",
+     "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa",
+     "size": 23413798
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/HentaiPark.png"
@@ -369,16 +369,16 @@
    "appID": "com.nailongpocket.probe",
    "developerName": "iosjs520",
    "localizedDescription": "",
-   "version": "3.2.31",
-   "versionDate": "2026-12-21T08:03:37Z",
-   "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.31/JuheAssistant-3.2.31-unsigned.ipa",
-   "size": 1690588,
+   "version": "3.2.33",
+   "versionDate": "2026-12-31T09:31:19Z",
+   "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.33/JuheAssistant-3.2.33-unsigned.ipa",
+   "size": 1566622,
    "versions": [
     {
-     "version": "3.2.31",
-     "date": "2026-12-21T08:03:37Z",
-     "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.31/JuheAssistant-3.2.31-unsigned.ipa",
-     "size": 1690588
+     "version": "3.2.33",
+     "date": "2026-12-31T09:31:19Z",
+     "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.33/JuheAssistant-3.2.33-unsigned.ipa",
+     "size": 1566622
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/JuheAssistant.png"
@@ -429,16 +429,16 @@
    "appID": "com.hitori.samae",
    "developerName": "Mikasa-san",
    "localizedDescription": "",
-   "version": "3.8.8",
-   "versionDate": "2026-12-31T03:47:04Z",
-   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
-   "size": 21326140,
+   "version": "3.9.3",
+   "versionDate": "2026-12-31T15:19:43Z",
+   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+   "size": 21661201,
    "versions": [
     {
-     "version": "3.8.8",
-     "date": "2026-12-31T03:47:04Z",
-     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
-     "size": 21326140
+     "version": "3.9.3",
+     "date": "2026-12-31T15:19:43Z",
+     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+     "size": 21661201
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Samae.png"
