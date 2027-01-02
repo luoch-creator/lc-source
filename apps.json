@@ -329,16 +329,16 @@
    "appID": "com.kdt.livecontainer",
    "developerName": "123huaiyy",
    "localizedDescription": "仅作版本告示：SS-ultimate 魔改版无法跟踪宿主（与官方源同 id 被绑定），不要在 lc 里点安装本条；宿主更新手动下载装",
-   "version": "3.8.19.1",
-   "versionDate": "2027-01-01T10:50:31Z",
-   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.19.1-ultimate/LiveContainer-SideStore-3.8.19-Ultimate.ipa",
-   "size": 86769042,
+   "version": "3.8.19.9",
+   "versionDate": "2027-01-01T23:24:54Z",
+   "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.19.9-ultimate/LiveContainer-SideStore-3.8.19-Ultimate.ipa",
+   "size": 91025605,
    "versions": [
     {
-     "version": "3.8.19.1",
-     "date": "2027-01-01T10:50:31Z",
-     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.19.1-ultimate/LiveContainer-SideStore-3.8.19-Ultimate.ipa",
-     "size": 86769042
+     "version": "3.8.19.9",
+     "date": "2027-01-01T23:24:54Z",
+     "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.19.9-ultimate/LiveContainer-SideStore-3.8.19-Ultimate.ipa",
+     "size": 91025605
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/LiveContainerUltimate.png"
@@ -429,16 +429,16 @@
    "appID": "com.hitori.samae",
    "developerName": "Mikasa-san",
    "localizedDescription": "",
-   "version": "3.9.9",
-   "versionDate": "2027-01-01T16:08:35Z",
-   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
-   "size": 22845097,
+   "version": "3.9.11",
+   "versionDate": "2027-01-02T04:52:51Z",
+   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+   "size": 22918640,
    "versions": [
     {
-     "version": "3.9.9",
-     "date": "2027-01-01T16:08:35Z",
-     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
-     "size": 22845097
+     "version": "3.9.11",
+     "date": "2027-01-02T04:52:51Z",
+     "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+     "size": 22918640
     }
    ],
    "iconURL": "https://github.com/luoch-creator/lc-source/releases/download/source/Samae.png"
